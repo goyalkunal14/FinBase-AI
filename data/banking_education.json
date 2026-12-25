@@ -1,0 +1,1681 @@
+{
+  "version": "1.5",
+  "description": "Original banking education guides with official further-reading links and explicitly dated SBI rate examples, separate from FinBase policy PDFs.",
+  "articles": [
+    {
+      "id": "bank",
+      "title": "Banking basics",
+      "category": "Accounts",
+      "aliases": [
+        "bank",
+        "banks",
+        "banking",
+        "banking system",
+        "what a bank does",
+        "types of bank",
+        "bank details",
+        "bank information",
+        "all banking services",
+        "complete bank details",
+        "bank services",
+        "banking services",
+        "bank products",
+        "types of banking services",
+        "full bank details",
+        "banking details",
+        "all about banking",
+        "everything about banking",
+        "bank full details",
+        "all bank details",
+        "entire bank details",
+        "banking full information",
+        "complete banking information"
+      ],
+      "text": "A bank is a financial institution that accepts deposits, processes payments and provides credit.\n\nDEPOSITS & ACCOUNTS\nSavings accounts for everyday personal banking; current accounts for business transactions; salary accounts for payroll; fixed and recurring deposits for saving on agreed interest terms.\n\nLOANS & CREDIT\nPersonal loans for individual expenses; home loans to buy or build property; education loans for studies; vehicle loans for transport; business loans for working capital and equipment; secured loans against assets such as gold or deposits.\n\nDIGITAL SERVICES\nNet banking and mobile banking, UPI, NEFT, RTGS, IMPS, debit and credit cards, ATM withdrawals, bill payments and statements.\n\nCUSTOMER SERVICE\nAccount opening and KYC, nomination, updating contact details, card blocking, dispute resolution and fraud reporting.\n\nAsk about a specific service, such as “how to take a home loan”, “loan interest rates”, “how to open a bank account”, or “how to activate net banking”. The bank's published rates, fees, eligibility and actual products depend on its terms.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "net-banking",
+      "title": "Net banking (internet banking)",
+      "category": "Digital banking",
+      "aliases": [
+        "net banking",
+        "netbanking",
+        "internet banking",
+        "online banking",
+        "e banking",
+        "ebanking",
+        "web banking",
+        "banking online",
+        "how to use net banking",
+        "how to start net banking",
+        "how to do net banking"
+      ],
+      "text": "Net banking, also called internet banking, lets customers access banking services through their bank’s official website. Common services include checking balances and statements, transferring funds, paying bills, and managing certain deposit or card services. To get started, use the bank’s official site and follow its registration process; available services and authentication methods vary. Never disclose a banking password, PIN or OTP.\n\nHOW TO START\nVisit the bank's official website or branch and use its approved registration process. Complete the required verification, set your credentials, and enable any required second factor. Sign in only on the genuine website. You can then use the permitted services such as statements, fund transfer, bill payments or deposit management.\n\nIf access fails, use the official reset or customer-support route. Never enter banking credentials in this assistant.",
+      "reference_title": "RBI — Financial awareness and safe digital banking",
+      "url": "https://www.rbi.org.in/commonman/images/FAME%20Booklet%20second%20edition/FAME%20Booklet%20English/FAME30072020.pdf"
+    },
+    {
+      "id": "mobile-banking",
+      "title": "Mobile banking",
+      "category": "Digital banking",
+      "aliases": [
+        "mobile banking",
+        "banking app",
+        "mobile banking app",
+        "app banking",
+        "m banking"
+      ],
+      "text": "Mobile banking allows customers to use the bank’s official mobile application for services such as checking accounts, making payments and accessing statements. It differs from internet banking mainly in the interface: a mobile app instead of a web browser. Install the official app only, keep it updated and protect the device and login credentials.",
+      "reference_title": "RBI — Financial awareness and safe digital banking",
+      "url": "https://www.rbi.org.in/commonman/images/FAME%20Booklet%20second%20edition/FAME%20Booklet%20English/FAME30072020.pdf"
+    },
+    {
+      "id": "net-registration",
+      "title": "Registering for net banking",
+      "category": "Digital banking",
+      "aliases": [
+        "activate net banking",
+        "net banking registration",
+        "register for net banking",
+        "enable net banking",
+        "start internet banking",
+        "activate internet banking",
+        "register internet banking",
+        "netbanking sign up"
+      ],
+      "text": "Registration is bank-specific. Start from your bank’s official website or branch. Follow the bank’s secure identity verification and credential setup process, then sign in through its official portal. Some banks offer online registration and others require branch assistance or existing credentials. Do not enter banking credentials on links sent by strangers.",
+      "reference_title": "RBI — Financial awareness and safe digital banking",
+      "url": "https://www.rbi.org.in/commonman/images/FAME%20Booklet%20second%20edition/FAME%20Booklet%20English/FAME30072020.pdf"
+    },
+    {
+      "id": "net-transfer",
+      "title": "Transferring money through internet banking",
+      "category": "Digital banking",
+      "aliases": [
+        "transfer money using net banking",
+        "net banking transfer",
+        "net banking fund transfer",
+        "send money online banking",
+        "internet banking transfer",
+        "transfer using internet banking",
+        "add beneficiary"
+      ],
+      "text": "A typical internet-banking transfer involves choosing the fund-transfer service, verifying the beneficiary details, entering the amount and authorizing the payment in the official bank portal. The bank may offer NEFT, RTGS or IMPS depending on the account and channel. Check the destination account details, applicable conditions and confirmation before submitting.",
+      "reference_title": "RBI — NEFT FAQs",
+      "url": "https://rbi.org.in/scripts/FAQDisplay.aspx?Id=60"
+    },
+    {
+      "id": "account-opening",
+      "title": "Opening a bank account",
+      "category": "Accounts",
+      "aliases": [
+        "open bank account",
+        "open a bank account",
+        "account opening",
+        "opening bank account",
+        "how to open account",
+        "bank account documents",
+        "account opening documents",
+        "how to create bank account",
+        "how to open a savings account",
+        "open savings account",
+        "open current account",
+        "create bank account"
+      ],
+      "text": "To open an account, choose a bank and an account type, review its terms, complete identity and address verification (KYC), and submit the bank’s application. Depending on the bank, onboarding may be offered online or at a branch. The accepted documents and eligibility depend on the institution and applicable rules.\n\nSTEP-BY-STEP\n1. Choose savings, current, salary or other suitable account and compare minimum-balance rules, transaction fees and access.\n2. Prepare accepted identity/address records, photograph and tax identification details where applicable.\n3. Apply at an official branch or online onboarding channel; complete KYC.\n4. Review the account terms, add a nomination if desired and make any required opening deposit.\n5. Activate the required services, such as debit card, mobile banking and net banking. Keep credentials private.\n\nBusiness accounts can require entity registration, ownership and authorization documents. Ask the institution for its checklist.",
+      "reference_title": "RBI — KYC FAQs",
+      "url": "https://rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3782"
+    },
+    {
+      "id": "savings-account",
+      "title": "Savings account",
+      "category": "Accounts",
+      "aliases": [
+        "savings account",
+        "saving account",
+        "savings bank account",
+        "savings accounts",
+        "saving bank account"
+      ],
+      "text": "A savings account is designed for holding personal funds while allowing everyday deposits, withdrawals and transfers. It may earn interest based on the bank’s terms. Minimum-balance conditions, interest calculations and service charges differ across account products.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "current-account",
+      "title": "Current account",
+      "category": "Accounts",
+      "aliases": [
+        "current account",
+        "business account",
+        "current accounts",
+        "business bank account"
+      ],
+      "text": "A current account is generally used by businesses or organisations that need frequent receipts and payments. It is designed for transaction management rather than personal savings. Interest, minimum balances, overdraft facilities and other terms depend on the bank and account product.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "salary-account",
+      "title": "Salary account",
+      "category": "Accounts",
+      "aliases": [
+        "salary account",
+        "payroll account",
+        "salary bank account"
+      ],
+      "text": "A salary account is an account used to receive salary payments, often offered under an employer’s arrangement with a bank. Features such as balance requirements may depend on the employer relationship and bank terms. Ask the bank what changes if salary credits stop.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "joint-account",
+      "title": "Joint account",
+      "category": "Accounts",
+      "aliases": [
+        "joint account",
+        "joint bank account",
+        "joint accounts"
+      ],
+      "text": "A joint account has more than one account holder. The operating instructions specify who can transact, such as all holders jointly or either holder individually. Account holders should confirm access, nomination and survivorship terms with the bank.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "balance",
+      "title": "Account balance and statements",
+      "category": "Accounts",
+      "aliases": [
+        "bank balance",
+        "account balance",
+        "available balance",
+        "ledger balance",
+        "bank statement",
+        "account statement",
+        "passbook",
+        "mini statement"
+      ],
+      "text": "A bank statement records account activity over a period, including deposits, withdrawals and payments. Available balance can differ from the recorded balance when funds are on hold or transactions are pending. Use the actual bank’s authenticated channel to view your account; this educational assistant cannot access your funds or records.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "nomination",
+      "title": "Bank account nomination",
+      "category": "Accounts",
+      "aliases": [
+        "nomination",
+        "nominee",
+        "bank nominee",
+        "account nominee",
+        "nomination facility"
+      ],
+      "text": "Nomination identifies a person whom the bank can deal with when settling a deceased account holder’s deposit under the applicable process. It helps simplify administration of the claim. It does not by itself resolve every question of inheritance or ownership; confirm the bank’s current nomination process.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "fd",
+      "title": "Fixed deposit (FD)",
+      "category": "Deposits",
+      "aliases": [
+        "fixed deposit",
+        "fd",
+        "term deposit",
+        "fixed deposits",
+        "time deposit",
+        "how to open fd",
+        "open fixed deposit",
+        "fd account opening",
+        "how to make fixed deposit"
+      ],
+      "text": "A fixed deposit is money placed with a bank for an agreed tenure on specified interest terms. Interest may be paid periodically or accumulated until maturity. Early withdrawal may reduce returns or attract a charge; check the deposit terms. Unlike a savings account, access to the money is subject to the deposit’s conditions.\n\nHOW TO OPEN\nUse the bank's official branch or online banking. Choose the deposit amount, tenure and interest-payout option; review the annual rate, maturity value, nominee and premature-closure conditions. Confirm and retain the deposit receipt.\n\nWHAT TO CHECK\nCompare the rate for the exact tenure and depositor category, compounding/payout frequency, tax treatment, and early withdrawal rules. Deposit rates can vary by amount, term and date.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "rd",
+      "title": "Recurring deposit (RD)",
+      "category": "Deposits",
+      "aliases": [
+        "recurring deposit",
+        "rd",
+        "recurring deposits",
+        "open recurring deposit",
+        "how to open rd"
+      ],
+      "text": "A recurring deposit allows the depositor to contribute a regular amount over an agreed period and earn interest under the deposit terms. A fixed deposit usually starts with a lump sum, while an RD supports periodic saving. Missed contributions and early closure are governed by the bank’s rules.\n\nHOW TO OPEN\nChoose a monthly contribution and tenure. Compare the applicable RD interest rate, maturity amount and missed-instalment or early-closure rules. Open through an approved channel, set up the recurring instruction and retain the confirmations.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "interest",
+      "title": "Interest and compounding",
+      "category": "Deposits",
+      "aliases": [
+        "interest",
+        "bank interest",
+        "interest rate",
+        "compound interest",
+        "simple interest",
+        "compounding",
+        "interest calculation"
+      ],
+      "text": "Interest is the cost of borrowing or the return paid on a deposit. Simple interest is calculated on the principal; compound interest also reflects previously accumulated interest. Actual deposit or loan returns depend on factors such as the rate, tenure and calculation method. This is a concept explanation, not a current rate quote.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "maturity",
+      "title": "Deposit maturity and premature withdrawal",
+      "category": "Deposits",
+      "aliases": [
+        "maturity",
+        "fd maturity",
+        "deposit maturity",
+        "premature withdrawal",
+        "break fd",
+        "early withdrawal"
+      ],
+      "text": "Maturity is the end of a deposit’s agreed term. Depending on the instructions, the bank may pay the proceeds or renew the deposit. Closing a deposit before maturity can affect interest and charges. Check the specific deposit agreement before acting.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "deposit-insurance",
+      "title": "Deposit insurance",
+      "category": "Deposits",
+      "aliases": [
+        "deposit insurance",
+        "dicgc",
+        "bank insurance",
+        "insured deposit",
+        "bank failure insurance"
+      ],
+      "text": "Deposit insurance protects eligible deposits at insured banks against specified bank-failure events, subject to the scheme’s coverage rules. It is not the same as investment insurance and does not protect every financial product. The official DICGC guide explains which deposits are covered and how the applicable coverage is calculated.",
+      "reference_title": "DICGC — Guide to deposit insurance",
+      "url": "https://www.dicgc.org.in/guide-to-deposit-insurance"
+    },
+    {
+      "id": "kyc",
+      "title": "Know Your Customer (KYC)",
+      "category": "Compliance & security",
+      "aliases": [
+        "kyc",
+        "know your customer",
+        "customer verification",
+        "identity verification",
+        "kyc full form",
+        "kyc meaning"
+      ],
+      "text": "KYC stands for Know Your Customer. It is the process through which a financial institution establishes and verifies customer identity and other required information. It helps prevent misuse of financial services and supports regulatory compliance. Account opening and periodic updates may require verification through the bank’s authorised channels.",
+      "reference_title": "RBI — KYC FAQs",
+      "url": "https://rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3782"
+    },
+    {
+      "id": "video-kyc",
+      "title": "Video KYC and e-KYC",
+      "category": "Compliance & security",
+      "aliases": [
+        "video kyc",
+        "v kyc",
+        "vkyc",
+        "e kyc",
+        "ekyc",
+        "digital kyc",
+        "online kyc"
+      ],
+      "text": "Digital KYC methods use authorised electronic processes to verify identity. Video KYC can involve an authorised video interaction with the institution, while other e-KYC methods may use approved digital identity checks. Follow your bank’s current instructions, and do not send documents to unknown links or callers.",
+      "reference_title": "RBI — KYC FAQs",
+      "url": "https://rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3782"
+    },
+    {
+      "id": "upi",
+      "title": "Unified Payments Interface (UPI)",
+      "category": "Payments",
+      "aliases": [
+        "upi",
+        "unified payments interface",
+        "upi payment",
+        "upi transfer",
+        "upi full form"
+      ],
+      "text": "UPI stands for Unified Payments Interface. It enables transfers between participating bank accounts through compatible apps. A UPI ID or QR code can help identify the recipient, and the payer authorizes a payment using the app’s approved authentication. Keep your UPI PIN secret; you do not need to enter it simply to receive ordinary person-to-person money.",
+      "reference_title": "NPCI — UPI FAQs",
+      "url": "https://www.npci.org.in/what-we-do/upi/faqs"
+    },
+    {
+      "id": "upi-pin",
+      "title": "UPI PIN and payment security",
+      "category": "Payments",
+      "aliases": [
+        "upi pin",
+        "upi password",
+        "reset upi pin",
+        "upi pin reset",
+        "upi pin change",
+        "change upi pin",
+        "forgot upi pin"
+      ],
+      "text": "A UPI PIN is a confidential credential used to authorize UPI payments and certain account operations. Use the official UPI app’s supported reset or change flow; the identity checks depend on your bank and app. Never reveal the PIN to a caller or enter it to claim a refund or reward from an unknown person.",
+      "reference_title": "NPCI — UPI FAQs",
+      "url": "https://www.npci.org.in/what-we-do/upi/faqs"
+    },
+    {
+      "id": "neft",
+      "title": "National Electronic Funds Transfer (NEFT)",
+      "category": "Payments",
+      "aliases": [
+        "neft",
+        "national electronic funds transfer",
+        "neft transfer",
+        "neft payment",
+        "neft full form"
+      ],
+      "text": "NEFT is an electronic bank-to-bank funds transfer system. Payment instructions are processed in settlement batches. Customers can generally initiate it through an enabled bank channel using verified beneficiary details such as account number and IFSC. Applicable limits and terms should be checked with the bank and RBI’s official FAQ.",
+      "reference_title": "RBI — NEFT FAQs",
+      "url": "https://rbi.org.in/scripts/FAQDisplay.aspx?Id=60"
+    },
+    {
+      "id": "rtgs",
+      "title": "Real Time Gross Settlement (RTGS)",
+      "category": "Payments",
+      "aliases": [
+        "rtgs",
+        "real time gross settlement",
+        "rtgs transfer",
+        "rtgs payment",
+        "rtgs full form"
+      ],
+      "text": "RTGS transfers settle individually on a real-time basis rather than through netting of batches. It is commonly associated with larger-value bank transfers. Use verified beneficiary details and check the current eligibility and service conditions in the bank’s channel or RBI FAQ.",
+      "reference_title": "RBI — RTGS FAQs",
+      "url": "https://rbi.org.in/SCRIPTs/FAQDisplay.aspx?Id=65"
+    },
+    {
+      "id": "imps",
+      "title": "Immediate Payment Service (IMPS)",
+      "category": "Payments",
+      "aliases": [
+        "imps",
+        "immediate payment service",
+        "imps transfer",
+        "imps payment",
+        "imps full form"
+      ],
+      "text": "IMPS is a real-time electronic money-transfer service operated by NPCI. Participating financial institutions can offer transfers through supported channels, including internet and mobile banking. Check the available beneficiary identifiers, transaction limits and fees with your institution.",
+      "reference_title": "NPCI — IMPS product and FAQs",
+      "url": "https://www.npci.org.in/product/imps"
+    },
+    {
+      "id": "ifsc",
+      "title": "Indian Financial System Code (IFSC)",
+      "category": "Payments",
+      "aliases": [
+        "ifsc",
+        "ifsc code",
+        "bank branch code",
+        "indian financial system code",
+        "ifsc full form"
+      ],
+      "text": "IFSC identifies a bank branch for electronic payment systems such as NEFT. Obtain the correct code from the recipient’s official bank information, the bank’s website or RBI’s branch listings. An IFSC is not the same as the recipient’s account number, so verify both before a transfer.",
+      "reference_title": "RBI — NEFT FAQs",
+      "url": "https://rbi.org.in/scripts/FAQDisplay.aspx?Id=60"
+    },
+    {
+      "id": "beneficiary",
+      "title": "Bank transfer beneficiary",
+      "category": "Payments",
+      "aliases": [
+        "beneficiary",
+        "payee",
+        "add payee",
+        "beneficiary account",
+        "recipient account"
+      ],
+      "text": "A beneficiary or payee is the person or entity intended to receive a payment. A bank may ask you to register the recipient and verify its account details before transferring money. Do not approve transfers to unknown beneficiaries or confirm details provided by an unverified caller.",
+      "reference_title": "RBI — NEFT FAQs",
+      "url": "https://rbi.org.in/scripts/FAQDisplay.aspx?Id=60"
+    },
+    {
+      "id": "qr",
+      "title": "QR code payments",
+      "category": "Payments",
+      "aliases": [
+        "qr code",
+        "qr payment",
+        "scan qr",
+        "upi qr",
+        "qr code payment"
+      ],
+      "text": "A payment QR code conveys payment-identifying information that a compatible app can read. Confirm the displayed recipient and amount before authorizing a payment. Scanning a code and entering a payment PIN may send money; be cautious of requests to do so in order to receive a refund or prize.",
+      "reference_title": "NPCI — UPI FAQs",
+      "url": "https://www.npci.org.in/what-we-do/upi/faqs"
+    },
+    {
+      "id": "wallet",
+      "title": "Digital wallet",
+      "category": "Digital banking",
+      "aliases": [
+        "digital wallet",
+        "e wallet",
+        "mobile wallet",
+        "prepaid wallet",
+        "payment wallet",
+        "ewallet"
+      ],
+      "text": "A digital wallet can store payment credentials or a prepaid balance depending on its type. A bank account, UPI app and stored-value wallet are not interchangeable products. Check whether the provider is authorised, what funding and withdrawal options it offers, and the applicable terms.",
+      "reference_title": "RBI — Financial awareness and safe digital banking",
+      "url": "https://www.rbi.org.in/commonman/images/FAME%20Booklet%20second%20edition/FAME%20Booklet%20English/FAME30072020.pdf"
+    },
+    {
+      "id": "bill-pay",
+      "title": "Online bill payment and auto-pay",
+      "category": "Digital banking",
+      "aliases": [
+        "bill payment",
+        "online bill payment",
+        "utility bill",
+        "auto pay",
+        "autopay",
+        "standing instruction",
+        "automatic payment",
+        "e mandate",
+        "emandate"
+      ],
+      "text": "Bill-payment services let customers make payments to supported billers through approved banking or payment channels. An auto-pay or standing instruction authorizes recurring payments under agreed conditions. Review the mandate amount, frequency, expiry and cancellation method before authorizing it.",
+      "reference_title": "RBI — Financial awareness and safe digital banking",
+      "url": "https://www.rbi.org.in/commonman/images/FAME%20Booklet%20second%20edition/FAME%20Booklet%20English/FAME30072020.pdf"
+    },
+    {
+      "id": "atm",
+      "title": "ATM and cash withdrawals",
+      "category": "Cards & ATM",
+      "aliases": [
+        "atm",
+        "automated teller machine",
+        "cash withdrawal",
+        "atm withdrawal",
+        "atm full form",
+        "atm machine"
+      ],
+      "text": "An automated teller machine (ATM) provides self-service banking options such as cash withdrawal and, on supported machines, account enquiries or deposits. Use your card and authentication only through the bank-approved process, shield the PIN and keep the transaction receipt or alert. Services and charges differ.",
+      "reference_title": "RBI — Financial awareness and safe digital banking",
+      "url": "https://www.rbi.org.in/commonman/images/FAME%20Booklet%20second%20edition/FAME%20Booklet%20English/FAME30072020.pdf"
+    },
+    {
+      "id": "debit-card",
+      "title": "Debit card",
+      "category": "Cards & ATM",
+      "aliases": [
+        "debit card",
+        "debit cards",
+        "bank debit card",
+        "atm card"
+      ],
+      "text": "A debit card lets you spend or withdraw money from a linked bank account, subject to available funds and the issuer’s conditions. It can support cash withdrawals and purchases through enabled channels. Unlike a credit card, it does not normally provide a separate revolving credit facility.",
+      "reference_title": "RBI — Credit and debit card directions",
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300"
+    },
+    {
+      "id": "credit-card",
+      "title": "Credit card",
+      "category": "Cards & ATM",
+      "aliases": [
+        "credit card",
+        "credit cards",
+        "card credit",
+        "revolving credit",
+        "apply credit card",
+        "apply for credit card",
+        "credit card application",
+        "credit card eligibility"
+      ],
+      "text": "A credit card provides a borrowing facility within an issuer-approved limit. Purchases create an outstanding amount that appears on a billing statement. Interest and other charges may apply if the balance is not repaid under the agreed terms. Review the due date and the issuer’s disclosures.\n\nHOW TO APPLY\nCheck the issuer's income, age and credit eligibility; compare annual fee, APR, interest-free period conditions and other charges. Apply officially with KYC and income records as requested. After approval, activate the card securely, set transaction controls and read each bill.\n\nPay attention to the total amount due rather than relying on minimum payments, which can leave interest-bearing debt. Cash withdrawals and foreign transactions can have additional costs.",
+      "reference_title": "RBI — Credit and debit card directions",
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300"
+    },
+    {
+      "id": "card-bill",
+      "title": "Credit card bill and minimum amount due",
+      "category": "Cards & ATM",
+      "aliases": [
+        "credit card bill",
+        "minimum amount due",
+        "minimum due",
+        "card statement",
+        "credit card due date",
+        "card billing cycle",
+        "credit card payment"
+      ],
+      "text": "The statement shows the billed outstanding, due date and minimum amount due. Paying only the minimum does not ordinarily clear the full debt; unpaid balances may attract interest and take longer to repay. Check the card’s interest and late-charge disclosures and use the issuer’s official payment method.",
+      "reference_title": "RBI — Credit and debit card directions",
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300"
+    },
+    {
+      "id": "credit-limit",
+      "title": "Credit limit",
+      "category": "Cards & ATM",
+      "aliases": [
+        "credit limit",
+        "card limit",
+        "credit card limit",
+        "credit utilization",
+        "credit utilisation"
+      ],
+      "text": "A credit limit is the maximum approved borrowing availability on a credit facility, subject to its conditions. Credit utilization describes how much of that available credit is in use. The issuer determines limits and changes; this assistant cannot check or approve your personal limit.",
+      "reference_title": "RBI — Credit and debit card directions",
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300"
+    },
+    {
+      "id": "card-security",
+      "title": "Card security and controls",
+      "category": "Cards & ATM",
+      "aliases": [
+        "cvv",
+        "card cvv",
+        "card pin",
+        "card safety",
+        "block card",
+        "lost card",
+        "stolen card",
+        "card fraud",
+        "card details"
+      ],
+      "text": "Card security codes and PINs help authenticate transactions. Do not share them in chat, email or over a call. If a card is missing or an unauthorized payment is suspected, contact the issuer through its verified channel and use its official blocking or dispute process promptly.",
+      "reference_title": "RBI — BE(A)WARE: financial fraud awareness",
+      "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+    },
+    {
+      "id": "loan",
+      "title": "Bank loans",
+      "category": "Loans & credit",
+      "aliases": [
+        "loan",
+        "loans",
+        "bank loan",
+        "borrow money",
+        "borrowing",
+        "types of loans",
+        "how to take loan",
+        "how to take a loan",
+        "how to get loan",
+        "how to get a loan",
+        "how to apply for loan",
+        "how to apply for a loan",
+        "loan application",
+        "loan process",
+        "loan procedure",
+        "loan requirements",
+        "loan eligibility",
+        "loan documents",
+        "loan types",
+        "different loan types",
+        "different types of loans",
+        "bank loans",
+        "loan approval process"
+      ],
+      "text": "A loan is borrowed money repaid under an agreement, usually with interest.\n\nCOMMON LOAN TYPES\n• Personal: individual expenses, typically unsecured.\n• Home: buying, constructing or renovating a home; property is commonly security.\n• Education: tuition and eligible study costs; can require a co-borrower or collateral.\n• Vehicle: new or used cars and two-wheelers; vehicle is usually security.\n• Business/MSME: working capital, expansion or equipment.\n• Gold: borrowing against pledged eligible gold.\n• Loan against fixed deposit: borrowing against your deposit.\n• Loan against property: funds secured by an existing property.\n• Agricultural: crop production, farm equipment or related activities.\n\nHOW TO TAKE A LOAN\n1. Decide purpose, amount and affordable repayment period.\n2. Compare official lender offers, annual interest, APR, processing fee, total repayment, collateral requirements and prepayment terms.\n3. Check eligibility: identity, age, income or business cash flow, existing debts, credit history and product-specific requirements.\n4. Prepare KYC, income records, bank statements and supporting documents for the loan type.\n5. Submit the application via an official bank channel; the bank checks eligibility and assesses security where applicable.\n6. Read the sanction letter, Key Facts Statement (KFS) and repayment schedule before signing.\n7. After disbursement, repay on time and request closure confirmation after final repayment.\n\nRates vary by lender, profile, amount, tenure and scheme. A low advertised starting rate is not guaranteed. Ask for the written quotation and APR, which reflects interest plus applicable included costs.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "personal-loan",
+      "title": "Personal loan",
+      "category": "Loans & credit",
+      "aliases": [
+        "personal loan",
+        "personal loans",
+        "unsecured personal loan",
+        "personal loan application",
+        "personal loan documents",
+        "personal loan eligibility"
+      ],
+      "text": "A personal loan finances individual needs, such as household expenses or a planned purchase, without normally pledging a specific asset.\n\nELIGIBILITY\nLenders review age, residency, employment or self-employment history, recurring income, credit profile, existing EMIs and repayment capacity.\n\nDOCUMENTS TO PREPARE\nAccepted identity and address proof, PAN or applicable alternative where permitted, recent income documents (salary slips, tax returns or business income proof as applicable), and bank statements. Exact requirements vary.\n\nHOW TO APPLY\n1. Calculate the amount required and affordable EMI.\n2. Compare offers from official bank channels and check eligibility.\n3. Submit the application and documents; complete verification.\n4. Review the offered annual rate, APR, processing charges, tenure and early-closure rules.\n5. Accept the sanction terms; funds are released after approval and required checks.\n\nREPAYMENT\nUsually scheduled instalments. Unsecured borrowing may have higher rates than secured borrowing. Late payment can affect credit history. Check the written offer; do not assume approval or a particular rate.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "home-loan",
+      "title": "Home loan and mortgage",
+      "category": "Loans & credit",
+      "aliases": [
+        "home loan",
+        "housing loan",
+        "house loan",
+        "mortgage",
+        "property loan",
+        "home loan application",
+        "home loan documents",
+        "home loan eligibility",
+        "housing loan application"
+      ],
+      "text": "A home loan typically finances purchase, construction or improvement of eligible residential property. The property is commonly pledged as security.\n\nELIGIBILITY\nThe bank assesses applicant income, existing obligations, credit profile, age, property value and legal title. Co-applicants may be considered. You may need to contribute part of the price yourself.\n\nDOCUMENTS TO PREPARE\nKYC, income proof, bank statements, property sale agreement or allotment letter, title records, approved plans where applicable, and details of your own contribution.\n\nHOW TO APPLY\n1. Set a property budget and check financing affordability.\n2. Compare fixed/floating rates, tenure, margin, total fees and APR.\n3. Apply online or at a branch and submit personal and property documents.\n4. The lender performs credit, legal and valuation checks.\n5. Review sanction terms, mortgage paperwork and disbursement conditions.\n6. Funds are released according to the purchase or construction arrangement; repay as scheduled.\n\nRISKS & COSTS\nFloating rates can change, affecting instalments or duration. Long borrowing periods may increase total interest. Review valuation, legal, processing and registration expenses. Default can put the property at risk.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "education-loan",
+      "title": "Education loan",
+      "category": "Loans & credit",
+      "aliases": [
+        "education loan",
+        "student loan",
+        "study loan",
+        "education loans",
+        "educational loan",
+        "foreign study loan",
+        "study abroad loan",
+        "overseas education loan",
+        "education loan documents",
+        "education loan application",
+        "education loan eligibility"
+      ],
+      "text": "An education loan funds eligible study expenses in India or abroad, potentially including tuition, accommodation, books or other approved costs.\n\nELIGIBILITY\nThe bank assesses the course, institution, recognized admission, estimated cost, student and co-borrower background, repayment prospects and product rules. Collateral and margin requirements depend on the loan scheme and amount; lack of property does not automatically make every scheme unavailable.\n\nDOCUMENTS TO PREPARE\nStudent and co-borrower KYC, admission letter, fee schedule, academic records, co-borrower income and bank records, estimated living costs, and offered security documents if required. For overseas study, passport, visa or other travel documents may be requested.\n\nHOW TO APPLY\n1. Obtain admission and estimate total course and living costs.\n2. Compare student loan schemes, eligible institutions, collateral and scholarships or applicable subsidy schemes.\n3. Apply via the official lender channel with your admission and financial records.\n4. Complete credit assessment and any valuation of collateral.\n5. Read sanction details, margin, disbursement schedule, interest during study and the repayment start date.\n6. The lender may disburse approved funds to the institution in instalments.\n\nREPAYMENT\nA permitted moratorium may postpone scheduled repayment, but interest can accrue. Confirm whether servicing interest during study is optional or required, and how it affects total cost. Floating rates can change. Do not assume that every student qualifies for a concessional or collateral-free loan.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "vehicle-loan",
+      "title": "Vehicle loan",
+      "category": "Loans & credit",
+      "aliases": [
+        "vehicle loan",
+        "car loan",
+        "bike loan",
+        "auto loan",
+        "two wheeler loan",
+        "vehicle loan application",
+        "car loan documents",
+        "car loan eligibility",
+        "motorcycle loan"
+      ],
+      "text": "A vehicle loan pays for an eligible car or two-wheeler, with the vehicle usually used as security.\n\nELIGIBILITY & DOCUMENTS\nBanks assess income, repayment capacity, credit profile, vehicle type and age. Prepare KYC, income proof, bank statements and dealer quotation or used-vehicle records. Ask how much down payment is required.\n\nHOW TO APPLY\n1. Choose the vehicle and obtain its quotation.\n2. Compare new/used vehicle financing, interest, APR, tenure and down payment.\n3. Apply through the official lender channel and submit records.\n4. Review sanction, insurance and registration requirements.\n5. Complete disbursement and repay instalments. After closure, obtain the lender's release documents to update the vehicle's security registration where required.\n\nUsed cars, new cars, electric vehicles and two-wheelers can have different rates. Compare the full cost; the vehicle can be at risk if repayment fails.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "business-loan",
+      "title": "Business loan and working capital",
+      "category": "Loans & credit",
+      "aliases": [
+        "business loan",
+        "msme loan",
+        "working capital",
+        "working capital loan",
+        "business loans",
+        "mudra loan",
+        "small business loan",
+        "startup loan",
+        "business loan application",
+        "business loan documents",
+        "msme loan eligibility"
+      ],
+      "text": "A business or MSME loan finances operations, equipment, expansion, stock or working capital. A term loan is usually repaid over a fixed schedule; a working-capital facility supports ongoing cash needs.\n\nELIGIBILITY & DOCUMENTS\nThe bank evaluates business activity, turnover, profitability, cash flow, existing debt, credit history and collateral/guarantee conditions. Prepare owner KYC, business registration, financial statements, tax returns or GST records where applicable, bank statements, project report or cash-flow estimates and security documents if needed.\n\nHOW TO APPLY\n1. Identify the financing purpose and cash-flow repayment capacity.\n2. Compare term loans, overdraft/cash credit, eligible MSME products and any applicable guarantee schemes.\n3. Discuss the facility with the bank and submit business and financial records.\n4. Complete verification, appraisal and security checks.\n5. Review benchmark, risk spread, fees, collateral, covenants and renewal conditions before accepting.\n\nINTEREST RATE\nThere is no single business-loan percentage: scheme, benchmark, risk rating, collateral and borrower profile determine the quote. Request the bank's published scheme pricing and written KFS or sanction terms. Government guarantee support does not guarantee approval.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "emi",
+      "title": "Equated Monthly Instalment (EMI)",
+      "category": "Loans & credit",
+      "aliases": [
+        "emi",
+        "emi calculation",
+        "equated monthly instalment",
+        "equated monthly installment",
+        "monthly installment",
+        "loan emi",
+        "emi full form"
+      ],
+      "text": "EMI stands for Equated Monthly Instalment. It is a scheduled monthly loan payment, commonly including principal and interest. The payment amount depends on the principal, interest rate and tenure. Review the actual repayment schedule; variable-rate loans or other contract features can change payment details.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "apr",
+      "title": "Annual percentage rate and loan disclosure",
+      "category": "Loans & credit",
+      "aliases": [
+        "apr",
+        "annual percentage rate",
+        "key facts statement",
+        "kfs",
+        "loan cost",
+        "processing fee",
+        "loan charges"
+      ],
+      "text": "APR expresses the annualised cost of borrowing, taking account of interest and relevant charges. A Key Facts Statement (where applicable) presents important loan conditions in a standardised format. It helps distinguish total credit cost from the headline interest rate. Use the lender’s actual disclosures for a specific loan.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "secured-loan",
+      "title": "Secured and unsecured loans",
+      "category": "Loans & credit",
+      "aliases": [
+        "secured loan",
+        "unsecured loan",
+        "collateral",
+        "loan security",
+        "secured loans",
+        "unsecured loans"
+      ],
+      "text": "A secured loan is backed by a pledged asset or other agreed security; failure to repay can put that security at risk. An unsecured loan does not require a specified pledged asset in the same way, but remains a contractual debt. Both are subject to credit assessment and individual loan terms.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "foreclosure",
+      "title": "Loan prepayment and foreclosure",
+      "category": "Loans & credit",
+      "aliases": [
+        "loan prepayment",
+        "prepayment",
+        "foreclosure",
+        "loan foreclosure",
+        "early loan closure",
+        "close loan early"
+      ],
+      "text": "Prepayment means paying some or all of the loan before its scheduled due dates. Foreclosure or early closure generally refers to fully settling outstanding loan obligations before the planned end. Whether fees apply depends on the type of credit, contract and applicable rules. Request the lender’s current closure statement.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "credit-score",
+      "title": "Credit report and credit score",
+      "category": "Loans & credit",
+      "aliases": [
+        "credit score",
+        "cibil",
+        "cibil score",
+        "credit report",
+        "credit history",
+        "credit bureau"
+      ],
+      "text": "A credit report summarises reported borrowing and repayment information. A credit score is a numerical estimate of credit risk based on the scoring provider’s method; lenders may use it alongside income and other information. Obtain your report from an authorised credit information company and dispute inaccuracies through official channels.",
+      "reference_title": "RBI — Consumer credit report",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=10590"
+    },
+    {
+      "id": "overdraft",
+      "title": "Overdraft",
+      "category": "Loans & credit",
+      "aliases": [
+        "overdraft",
+        "od facility",
+        "overdraft account",
+        "cash credit"
+      ],
+      "text": "An overdraft lets an eligible account holder draw funds up to an approved credit limit under agreed terms. It is a form of borrowing, not extra deposited money. Interest and fees depend on the facility and usage; check the lender’s conditions before drawing funds.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "cheque",
+      "title": "Cheque and clearing",
+      "category": "Payments",
+      "aliases": [
+        "cheque",
+        "check book",
+        "cheque book",
+        "cheque clearing",
+        "cheque bounce",
+        "bounced cheque"
+      ],
+      "text": "A cheque instructs a bank to pay an amount from the drawer’s account under the relevant conditions. Clearing is the process used to exchange and settle cheque payments. A cheque may be returned for reasons such as insufficient funds or invalid details. Confirm clearing timelines and remedies with the bank.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "otp",
+      "title": "One-time password (OTP)",
+      "category": "Compliance & security",
+      "aliases": [
+        "otp",
+        "one time password",
+        "otp full form",
+        "bank otp",
+        "otp fraud"
+      ],
+      "text": "An OTP is a temporary authentication code used in an approved verification or transaction flow. Treat it as confidential, even if someone claims to be bank staff. If you receive a code you did not request, do not share it or authorise the unexpected process; contact the bank through an official channel.",
+      "reference_title": "RBI — BE(A)WARE: financial fraud awareness",
+      "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+    },
+    {
+      "id": "phishing",
+      "title": "Phishing and online banking scams",
+      "category": "Compliance & security",
+      "aliases": [
+        "phishing",
+        "vishing",
+        "smishing",
+        "banking scam",
+        "online banking fraud",
+        "fake bank website",
+        "online fraud",
+        "bank fraud",
+        "fraudulent call"
+      ],
+      "text": "Phishing uses deceptive messages or websites to obtain confidential information; similar scams use phone calls or texts. Avoid unknown links, verify the institution through a trusted channel and never disclose passwords, PINs, OTPs or card security codes. If an unauthorized transfer occurs, report it promptly through the bank and official cybercrime channels.",
+      "reference_title": "RBI — BE(A)WARE: financial fraud awareness",
+      "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+    },
+    {
+      "id": "fraud-report",
+      "title": "Reporting financial cyber fraud",
+      "category": "Compliance & security",
+      "aliases": [
+        "report fraud",
+        "report cyber fraud",
+        "cyber crime",
+        "cybercrime",
+        "unauthorized transaction",
+        "unauthorised transaction",
+        "money stolen",
+        "financial fraud",
+        "scam money",
+        "fraud complaint"
+      ],
+      "text": "If money is lost through suspected cyber fraud, promptly contact the bank through a verified channel, block affected payment access if appropriate and retain transaction records. In India, the official National Cyber Crime Reporting Portal lists 1930 for financial cyber fraud reporting. Do not disclose confidential credentials in this chat.",
+      "reference_title": "Government of India — National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in/Webform/Accept.aspx"
+    },
+    {
+      "id": "complaints",
+      "title": "Bank complaint and grievance redress",
+      "category": "Customer support",
+      "aliases": [
+        "bank complaint",
+        "complain to bank",
+        "rbi ombudsman",
+        "banking ombudsman",
+        "bank grievance",
+        "grievance redressal",
+        "rbi complaint",
+        "complaint against bank"
+      ],
+      "text": "Start with the institution’s formal customer grievance process and keep the complaint reference and response. Where applicable, an unresolved service complaint may be eligible for the RBI’s alternate grievance redress arrangements, including its Ombudsman scheme. Review the official current eligibility and filing procedure.",
+      "reference_title": "RBI — Integrated Ombudsman Scheme FAQs",
+      "url": "https://rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3407"
+    },
+    {
+      "id": "failed-payment",
+      "title": "Failed or pending payments",
+      "category": "Customer support",
+      "aliases": [
+        "failed payment",
+        "payment failed",
+        "pending transaction",
+        "payment pending",
+        "money deducted",
+        "failed transaction",
+        "transaction refund",
+        "payment refund",
+        "payment reversal"
+      ],
+      "text": "If a payment fails or remains pending, check its status in the bank or payment app and retain the transaction reference. A reversal or refund depends on the payment rail and applicable rules. Use the bank’s official dispute channel if it remains unresolved; never pay an unknown caller to release a refund.",
+      "reference_title": "RBI — Financial awareness and safe digital banking",
+      "url": "https://www.rbi.org.in/commonman/images/FAME%20Booklet%20second%20edition/FAME%20Booklet%20English/FAME30072020.pdf"
+    },
+    {
+      "id": "dormant",
+      "title": "Dormant or inactive account",
+      "category": "Accounts",
+      "aliases": [
+        "dormant account",
+        "inactive account",
+        "inoperative account",
+        "reactivate account",
+        "account dormant"
+      ],
+      "text": "An account may be classified as inactive or inoperative after a period without qualifying activity under applicable rules. Reactivation normally requires the institution’s verification process. The exact conditions and timeline depend on the account and current policy; contact the bank through its official channel.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "mutual-fund",
+      "title": "Mutual fund",
+      "category": "Investing basics",
+      "aliases": [
+        "mutual fund",
+        "mutual funds",
+        "mf",
+        "mutual fund investment"
+      ],
+      "text": "A mutual fund pools investors’ money in a scheme that holds assets according to its investment objective. Investors own units, whose value depends on the fund’s holdings and expenses. Returns fluctuate and are not guaranteed merely because a scheme is offered through a bank.",
+      "reference_title": "SEBI Investor — Financial Education Booklet",
+      "url": "https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf"
+    },
+    {
+      "id": "sip",
+      "title": "Systematic Investment Plan (SIP)",
+      "category": "Investing basics",
+      "aliases": [
+        "sip",
+        "systematic investment plan",
+        "mutual fund sip",
+        "sip full form"
+      ],
+      "text": "SIP stands for Systematic Investment Plan, a method of investing set amounts periodically in a mutual fund. Different payment dates may purchase different numbers of units as prices change. A SIP is an investment method, not a guaranteed return or a bank deposit.",
+      "reference_title": "SEBI Investor — Financial Education Booklet",
+      "url": "https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf"
+    },
+    {
+      "id": "nav",
+      "title": "Net asset value (NAV)",
+      "category": "Investing basics",
+      "aliases": [
+        "nav",
+        "net asset value",
+        "mutual fund nav",
+        "nav full form"
+      ],
+      "text": "NAV is the net value of a fund’s assets after liabilities, divided by its outstanding units. It represents a per-unit value used in mutual fund transactions under the applicable scheme rules. It is not a measure of guaranteed future returns.",
+      "reference_title": "SEBI Investor — Financial Education Booklet",
+      "url": "https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf"
+    },
+    {
+      "id": "risk",
+      "title": "Investment risk and liquidity",
+      "category": "Investing basics",
+      "aliases": [
+        "risk",
+        "investment risk",
+        "liquidity",
+        "diversification",
+        "risk return",
+        "market risk"
+      ],
+      "text": "Investment risk is the possibility of loss or results differing from expectations. Liquidity describes how readily an asset can be converted to cash without excessive cost or loss. Diversification spreads exposure but does not eliminate risk. Consider the actual product disclosure and consult a qualified professional for individual advice.",
+      "reference_title": "SEBI Investor — Investment considerations",
+      "url": "https://investor.sebi.gov.in/investment-thingsbeforeinv.html"
+    },
+    {
+      "id": "bonds",
+      "title": "Bonds and shares",
+      "category": "Investing basics",
+      "aliases": [
+        "bond",
+        "bonds",
+        "shares",
+        "stock",
+        "stocks",
+        "equity",
+        "government bond",
+        "debt security"
+      ],
+      "text": "A share represents ownership in a company; a bond or debt security represents borrowing by an issuer under defined terms. Share values and dividends may vary, while bonds can carry interest-rate, credit and other risks. Neither should be treated as identical to a bank deposit.",
+      "reference_title": "SEBI Investor — Financial Education Booklet",
+      "url": "https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf"
+    },
+    {
+      "id": "saving",
+      "title": "Saving and budgeting",
+      "category": "Financial literacy",
+      "aliases": [
+        "saving",
+        "savings",
+        "budget",
+        "budgeting",
+        "personal finance",
+        "emergency fund"
+      ],
+      "text": "Saving is setting aside resources for later use. Budgeting records expected income and spending so that obligations and goals can be planned. An emergency reserve provides accessible resources for unexpected costs; the appropriate amount depends on personal circumstances.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "inflation",
+      "title": "Inflation and purchasing power",
+      "category": "Financial literacy",
+      "aliases": [
+        "inflation",
+        "purchasing power",
+        "inflation rate"
+      ],
+      "text": "Inflation describes a rise in the general price level over time, which reduces the purchasing power of money. A nominal return measures growth in money terms; real return takes changes in purchasing power into account. This is a concept explanation, not a forecast of current inflation.",
+      "reference_title": "SEBI Investor — Investment considerations",
+      "url": "https://investor.sebi.gov.in/investment-thingsbeforeinv.html"
+    },
+    {
+      "id": "rbi",
+      "title": "Reserve Bank of India (RBI)",
+      "category": "Banking system",
+      "aliases": [
+        "rbi",
+        "reserve bank of india",
+        "central bank of india role",
+        "rbi full form",
+        "role of rbi",
+        "central bank"
+      ],
+      "text": "The Reserve Bank of India is India’s central bank. Its responsibilities include monetary policy, regulation and supervision of covered financial institutions, issuing currency and supporting payment and settlement systems. It is distinct from a commercial bank where individuals usually maintain retail accounts.",
+      "reference_title": "RBI — Monetary policy overview",
+      "url": "https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
+    },
+    {
+      "id": "repo-rate",
+      "title": "Policy repo rate",
+      "category": "Banking system",
+      "aliases": [
+        "repo rate",
+        "repo",
+        "policy repo rate",
+        "rbi repo rate"
+      ],
+      "text": "The policy repo rate is a key monetary policy interest rate associated with RBI lending liquidity to eligible banks against approved collateral through repo arrangements. Changes can influence market interest rates and borrowing costs, though individual product rates depend on other factors. See the RBI for the current rate.",
+      "reference_title": "RBI — Monetary policy overview",
+      "url": "https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
+    },
+    {
+      "id": "reverse-repo",
+      "title": "Reverse repo",
+      "category": "Banking system",
+      "aliases": [
+        "reverse repo",
+        "reverse repo rate"
+      ],
+      "text": "A reverse repo operation enables the central bank to absorb liquidity against eligible securities under the applicable framework. It is a monetary policy operation, rather than a retail deposit interest rate. The RBI sets and updates the relevant operational arrangements.",
+      "reference_title": "RBI — Monetary policy overview",
+      "url": "https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
+    },
+    {
+      "id": "crr",
+      "title": "Cash Reserve Ratio (CRR)",
+      "category": "Banking system",
+      "aliases": [
+        "crr",
+        "cash reserve ratio",
+        "crr full form"
+      ],
+      "text": "CRR is the required cash-balance proportion of specified bank liabilities that eligible banks maintain with the Reserve Bank. It is a reserve requirement for banks, not money retained from an individual customer’s deposit. The required ratio can change; consult the RBI for the applicable value.",
+      "reference_title": "RBI — Banking data definitions",
+      "url": "https://www.rbi.org.in/SCRIPTs/PublicationsView.aspx?id=24094"
+    },
+    {
+      "id": "slr",
+      "title": "Statutory Liquidity Ratio (SLR)",
+      "category": "Banking system",
+      "aliases": [
+        "slr",
+        "statutory liquidity ratio",
+        "slr full form"
+      ],
+      "text": "SLR is the required proportion of specified bank liabilities held in prescribed liquid assets, such as eligible government securities. It differs from CRR, which concerns cash balances maintained with the RBI. Consult official RBI material for the current requirement.",
+      "reference_title": "RBI — Banking data definitions",
+      "url": "https://www.rbi.org.in/SCRIPTs/PublicationsView.aspx?id=24094"
+    },
+    {
+      "id": "bank-rate",
+      "title": "Bank rate",
+      "category": "Banking system",
+      "aliases": [
+        "bank rate",
+        "rbi bank rate"
+      ],
+      "text": "Bank rate is a central-bank rate defined in relation to eligible commercial paper and used in RBI arrangements including certain reserve-requirement shortfalls. It is not the same as the retail rate a customer receives on a deposit or pays on a loan.",
+      "reference_title": "RBI — Monetary policy overview",
+      "url": "https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
+    },
+    {
+      "id": "nbfc",
+      "title": "Non-banking financial company (NBFC)",
+      "category": "Banking system",
+      "aliases": [
+        "nbfc",
+        "non banking financial company",
+        "nonbanking financial company",
+        "nbfc full form"
+      ],
+      "text": "An NBFC is a financial company engaged predominantly in specified financial activities, such as lending or investment, under the relevant regulatory framework. It is not the same as a bank: NBFCs cannot accept demand deposits, and their deposit products are not covered by bank deposit insurance in the same way.",
+      "reference_title": "RBI — NBFC FAQs",
+      "url": "https://rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=1167"
+    },
+    {
+      "id": "bsbda",
+      "title": "Basic Savings Bank Deposit Account (BSBDA)",
+      "category": "Accounts",
+      "aliases": [
+        "bsbda",
+        "basic savings bank deposit account",
+        "basic savings account",
+        "zero balance account"
+      ],
+      "text": "A BSBDA is a type of basic savings bank deposit account intended to provide core banking access without a minimum-balance requirement. Its facilities and conditions follow the applicable regulatory framework and account terms. Check the bank’s current product details for transaction conditions.",
+      "reference_title": "RBI — Basic savings bank deposit account",
+      "url": "https://rbi.org.in/commonperson/english/Scripts/SMSBSBDA.aspx"
+    },
+    {
+      "id": "nre",
+      "title": "Non-Resident External (NRE) account",
+      "category": "Accounts",
+      "aliases": [
+        "nre",
+        "nre account",
+        "non resident external account"
+      ],
+      "text": "An NRE account is a rupee-denominated account available to eligible non-residents under India’s foreign-exchange rules. It is used in accordance with permitted funding, withdrawal and transfer conditions. Because tax and eligibility rules depend on circumstances, confirm current requirements with the bank or an authorised adviser.",
+      "reference_title": "RBI — Accounts in India by non-residents",
+      "url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf"
+    },
+    {
+      "id": "nro",
+      "title": "Non-Resident Ordinary (NRO) account",
+      "category": "Accounts",
+      "aliases": [
+        "nro",
+        "nro account",
+        "non resident ordinary account"
+      ],
+      "text": "An NRO account is a rupee account used by eligible non-residents for permitted rupee transactions in India, such as managing eligible local income. Transfer and tax treatment are governed by applicable rules and individual circumstances. Check the current RBI FAQ and the bank’s terms.",
+      "reference_title": "RBI — Accounts in India by non-residents",
+      "url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf"
+    },
+    {
+      "id": "fcnr",
+      "title": "Foreign Currency Non-Resident (FCNR) deposit",
+      "category": "Accounts",
+      "aliases": [
+        "fcnr",
+        "fcnr account",
+        "fcnr deposit",
+        "foreign currency non resident account"
+      ],
+      "text": "An FCNR(B) account is a term-deposit arrangement available to eligible non-residents in permitted foreign currencies. It differs from rupee-denominated non-resident accounts in currency and deposit features. Availability, maturity and interest terms vary under the applicable rules.",
+      "reference_title": "RBI — Accounts in India by non-residents",
+      "url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf"
+    },
+    {
+      "id": "cts",
+      "title": "Cheque Truncation System (CTS)",
+      "category": "Payments",
+      "aliases": [
+        "cts",
+        "cheque truncation",
+        "cheque truncation system",
+        "cts cheque"
+      ],
+      "text": "CTS allows clearing through electronic cheque images and accompanying data rather than routinely moving the physical cheque between banks. The arrangement helps automate clearing. Actual availability of funds depends on the relevant clearing and bank procedures.",
+      "reference_title": "RBI — Cheque clearing FAQs",
+      "url": "https://rbi.org.in/commonman/Upload/English/FAQs/PDFs/CHEQUE07012026.pdf"
+    },
+    {
+      "id": "micr",
+      "title": "Magnetic Ink Character Recognition (MICR)",
+      "category": "Payments",
+      "aliases": [
+        "micr",
+        "micr code",
+        "magnetic ink character recognition",
+        "micr full form"
+      ],
+      "text": "MICR refers to machine-readable characters traditionally printed on cheques to support their identification and processing. It differs from IFSC, which identifies bank branches in electronic payment arrangements such as NEFT. Use the correct identifier for the transaction you are performing.",
+      "reference_title": "RBI — Cheque Truncation System FAQs",
+      "url": "https://systemhealth.rbi.org.in/Scripts/FS_FAQs.aspx_Id%3D63%26fn%3D9.html"
+    },
+    {
+      "id": "utr",
+      "title": "Unique Transaction Reference (UTR)",
+      "category": "Payments",
+      "aliases": [
+        "utr",
+        "utr number",
+        "unique transaction reference",
+        "transaction reference number",
+        "utr full form"
+      ],
+      "text": "A UTR or equivalent payment reference identifies a particular transfer within the relevant payment system. It helps the bank investigate or trace the payment. Retain the reference when contacting official support, but avoid sharing personal transaction details in public chats.",
+      "reference_title": "RBI — RTGS FAQs",
+      "url": "https://rbi.org.in/SCRIPTs/FAQDisplay.aspx?Id=65"
+    },
+    {
+      "id": "pan",
+      "title": "PAN and bank identification",
+      "category": "Compliance & security",
+      "aliases": [
+        "pan",
+        "pan card",
+        "permanent account number",
+        "pan full form"
+      ],
+      "text": "PAN stands for Permanent Account Number. Banks may request a valid PAN or another permitted declaration where applicable during customer verification or certain transactions. Confirm your institution’s current KYC requirements and submit documents only through official authorised channels.",
+      "reference_title": "RBI — KYC FAQs",
+      "url": "https://rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3782"
+    },
+    {
+      "id": "debit-credit",
+      "title": "Debit and credit in a bank statement",
+      "category": "Accounts",
+      "aliases": [
+        "debit",
+        "credit",
+        "debit and credit",
+        "credit and debit",
+        "debit transaction",
+        "credit transaction"
+      ],
+      "text": "From a customer’s bank-statement perspective, a debit usually records money going out of the account and a credit usually records money coming in. Accounting meanings depend on the account and perspective. Use the transaction description and official statement to understand individual entries.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "loan-tenure",
+      "title": "Loan tenure and principal",
+      "category": "Loans & credit",
+      "aliases": [
+        "loan tenure",
+        "tenure",
+        "principal amount",
+        "loan principal",
+        "repayment period"
+      ],
+      "text": "Principal is the amount borrowed before interest and relevant charges. Tenure is the agreed repayment period. A longer or shorter repayment term affects the scheduled payment and total borrowing cost; compare the actual loan disclosure and schedule rather than assuming all lenders offer the same terms.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "card-comparison",
+      "title": "Credit card vs debit card",
+      "category": "Cards & ATM",
+      "aliases": [
+        "credit card vs debit card",
+        "debit card vs credit card",
+        "difference between credit card and debit card",
+        "difference between debit card and credit card"
+      ],
+      "text": "A debit card ordinarily draws from funds already in a linked deposit account. A credit card uses an approved credit facility and generates an amount owed to the issuer. Different fee, interest and risk conditions apply; review the issuer’s terms and protect the security credentials of either card.",
+      "reference_title": "RBI — Credit and debit card directions",
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300"
+    },
+    {
+      "id": "swift",
+      "title": "SWIFT international payment messaging",
+      "category": "Payments",
+      "aliases": [
+        "swift",
+        "swift transfer",
+        "swift payment",
+        "international bank transfer",
+        "cross border payment",
+        "international remittance"
+      ],
+      "text": "Swift provides a network through which financial institutions communicate payment instructions across borders. It does not itself move the underlying money; the participating institutions process the funds transfer. Timing, exchange rates, intermediaries and fees depend on the actual transfer.",
+      "reference_title": "Swift — What is Swift?",
+      "url": "https://www.swift.com/about-us/who-we-are/what-swift"
+    },
+    {
+      "id": "bic",
+      "title": "SWIFT/BIC identifier",
+      "category": "Payments",
+      "aliases": [
+        "bic",
+        "bic code",
+        "swift code",
+        "swift bic",
+        "business identifier code"
+      ],
+      "text": "A BIC is an international identifier for a financial or other business institution. In a cross-border payment, it may help identify the institution to which payment instructions are routed. Obtain the correct identifier and account details from the bank through a verified channel.",
+      "reference_title": "Swift — Business Identifier Code",
+      "url": "https://www.swift.com/standards/data-standards/bic-business-identifier-code"
+    },
+    {
+      "id": "nach",
+      "title": "National Automated Clearing House (NACH)",
+      "category": "Payments",
+      "aliases": [
+        "nach",
+        "ecs",
+        "national automated clearing house",
+        "nach mandate",
+        "ecs mandate",
+        "nach full form",
+        "electronic clearing service"
+      ],
+      "text": "NACH is NPCI’s centralised clearing arrangement supporting recurring or bulk interbank credits and debits, such as authorised recurring collections and certain salary or benefit payments. A mandate records payment authorisation under its stated conditions. Check your bank’s instructions for creating, modifying or cancelling one.",
+      "reference_title": "NPCI — NACH product booklet",
+      "url": "https://www.npci.org.in/uploads/Product_Booklet_5_f2e22ecd58.pdf"
+    },
+    {
+      "id": "rupay",
+      "title": "RuPay card payment network",
+      "category": "Cards & ATM",
+      "aliases": [
+        "rupay",
+        "rupay card",
+        "rupay debit card",
+        "rupay credit card"
+      ],
+      "text": "RuPay is a card payment network developed by NPCI. Participating issuers may issue debit, credit or prepaid cards using the network. It provides payment acceptance through supported channels; the issuer determines the card’s specific benefits, fees and usage conditions.",
+      "reference_title": "NPCI — RuPay overview",
+      "url": "https://www.npci.org.in/PDF/npci/digital-press-kit/RuPay-Brand-Guidelines.pdf"
+    },
+    {
+      "id": "gold-loan",
+      "title": "Gold loan",
+      "category": "Loans & credit",
+      "aliases": [
+        "gold loan",
+        "gold loans",
+        "loan against gold",
+        "gold loan application"
+      ],
+      "text": "A gold loan is secured by eligible gold pledged with a lender.\n\nELIGIBILITY & DOCUMENTS\nThe lender checks identity, ownership and acceptable gold type, purity and valuation. Prepare KYC and any bank-required records. The lender sets the maximum advance against assessed value.\n\nHOW TO APPLY\nVisit the bank's authorized gold-loan branch with eligible gold and documentation. Obtain the valuation and written offer. Compare interest, fees, tenure, repayment method and the rules for release or auction of pledged gold. Sign only after understanding them. Repay and collect the gold with a closure receipt.\n\nSome gold loans have monthly EMI repayment; others require repayment at maturity or work as overdrafts. Do not assume the same rate or payment schedule applies to every variant.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "fd-loan",
+      "title": "Loan against fixed deposit",
+      "category": "Loans & credit",
+      "aliases": [
+        "loan against fixed deposit",
+        "loan against fd",
+        "fd loan",
+        "fixed deposit loan",
+        "deposit backed loan"
+      ],
+      "text": "A loan or overdraft against a fixed deposit uses the deposit as security rather than closing it prematurely. The lender typically places a lien on the eligible deposit.\n\nHOW TO APPLY\nConfirm the deposit is eligible and check permitted loan amount, pricing and repayment rules. Apply through an official channel with identity and deposit details. Review the lien, interest calculation and maturity/closure terms. Repay the facility and ensure the lien is released.\n\nThe interest rate may be expressed as a spread above the deposit's own interest rate. Compare the cost with premature deposit closure. The deposit may be used to recover unpaid dues under the agreement.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "property-loan",
+      "title": "Loan against property",
+      "category": "Loans & credit",
+      "aliases": [
+        "loan against property",
+        "lap loan",
+        "property backed loan",
+        "mortgage loan against property"
+      ],
+      "text": "A loan against property uses an existing eligible property as collateral for approved financing needs. It differs from a home-purchase loan.\n\nHOW TO APPLY\nGather KYC, income records, bank statements, title deeds and property records. Request a quote and submit an application. Expect credit assessment, title verification and valuation. Compare permitted loan amount, rates, fees and tenure. Review mortgage terms before disbursement.\n\nA property-backed loan does not automatically qualify for home-loan interest pricing. Missed repayment can place the pledged property at risk.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "agri-loan",
+      "title": "Agricultural and farm loans",
+      "category": "Loans & credit",
+      "aliases": [
+        "agriculture loan",
+        "agricultural loan",
+        "farm loan",
+        "crop loan",
+        "kisan credit card",
+        "kcc"
+      ],
+      "text": "Agricultural credit supports eligible farming needs such as crop production, irrigation, livestock or equipment. Crop-credit and farm term-loan rules differ.\n\nHOW TO APPLY\nApproach the bank's agricultural lending desk. Prepare KYC, land ownership or cultivation/tenancy records as applicable, crop or farm activity details, estimated costs, and other requested financial information. Confirm the eligible scheme, security, credit limit, repayment season, interest and any applicable subsidy conditions.\n\nA subsidy or subsidized rate may depend on an official government scheme, eligibility and timely repayment. Verify the actual written bank terms; no universal farm-loan percentage is implied.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "loan-rejection",
+      "title": "Loan approval and rejection",
+      "category": "Loans & credit",
+      "aliases": [
+        "loan rejection",
+        "loan rejected",
+        "why loan rejected",
+        "loan approval",
+        "improve loan eligibility",
+        "loan declined"
+      ],
+      "text": "Lenders may decline a loan because of affordability, inconsistent documents, credit history, product criteria, collateral or other assessment factors.\n\nAsk the lender for the applicable reason and check your documents and credit report for errors. If you have existing repayments, reassess affordability. Consider a suitable product or co-applicant if permitted. Avoid repeated speculative applications and anyone promising guaranteed approval for an upfront fee. Loan decisions are the lender's responsibility.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "loan-rate-basics",
+      "title": "Loan interest rates and rate comparison",
+      "category": "Loans & credit",
+      "aliases": [
+        "loan interest rates",
+        "loan interest rate",
+        "loan rate",
+        "loan rates",
+        "bank loan interest rate",
+        "annual loan rate",
+        "interest on loans",
+        "loan percentage",
+        "loan percent",
+        "loan interest percentage",
+        "compare loan rates",
+        "different loan rates"
+      ],
+      "text": "Loan interest is usually expressed as a yearly percentage of the borrowed amount or outstanding balance.\n\nFIXED VS FLOATING\nFixed pricing is governed by the agreed contract; floating pricing may change with the benchmark. Ask how a rate change affects EMI or tenure.\n\nNOMINAL RATE VS APR\nCompare the annual interest rate, APR, processing and other disclosed fees, repayment schedule and total amount payable. A starting rate is conditional, not guaranteed.\n\nRATE COMPARISON\nPersonal, home, education, vehicle, gold and deposit-backed loans have different pricing. Ask for the bank and type to compare specific offers. The separate SBI example snapshots in this guide are historical published figures, not live quotations or FinBase rates.",
+      "reference_title": "RBI — Loan disclosures and Key Facts Statement",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140"
+    },
+    {
+      "id": "debit-card-apply",
+      "title": "Getting and activating a debit card",
+      "category": "Cards & ATM",
+      "aliases": [
+        "apply debit card",
+        "apply for debit card",
+        "debit card application",
+        "activate debit card",
+        "get debit card",
+        "how to get atm card"
+      ],
+      "text": "Contact your bank through its official branch or app to request a debit card linked to an eligible account. Confirm card type, annual or replacement fees, transaction limits and delivery method. Activate it and set the PIN using the bank's authorized channel. Enable only needed transaction types and never share the PIN or OTP. Use the bank's official emergency channel to block a lost card.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "account-closure",
+      "title": "Closing a bank account",
+      "category": "Accounts",
+      "aliases": [
+        "close bank account",
+        "account closure",
+        "close my account",
+        "close savings account",
+        "close current account"
+      ],
+      "text": "Settle dues, cancel or move standing instructions, arrange transfer of remaining funds and check pending transactions. Contact the bank for its authorized closure request and any required documents. Ask about charges or linked products, obtain written acknowledgement, and retain final statements. This guide cannot close an account or verify its balance.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "bank-transfer",
+      "title": "Choosing a bank transfer method",
+      "category": "Digital banking",
+      "aliases": [
+        "transfer money",
+        "send money",
+        "bank transfer",
+        "money transfer",
+        "fund transfer",
+        "how to transfer money",
+        "how to send money"
+      ],
+      "text": "Choose an official payment method such as UPI, NEFT, RTGS or IMPS according to the amount, urgency and applicable bank conditions. Verify the recipient details before authorizing. For account-number transfers, check account number and IFSC; for UPI, verify the recipient name. Review applicable fees and limits and retain the transaction reference. Never reveal your PIN or OTP to another person. If a transfer fails or goes to the wrong recipient, promptly contact your bank through its official support channel.",
+      "reference_title": "RBI — Financial Awareness Messages",
+      "url": "https://rbi.org.in/CommonPerson/images/FAME202426022024.pdf"
+    },
+    {
+      "id": "rate-personal-loan",
+      "title": "SBI example — Personal loan",
+      "category": "Loan rate snapshots",
+      "aliases": [
+        "SBI personal loan rate snapshot"
+      ],
+      "text": "Published SBI example (source date: 28 Sep 2026 (page update); checked 25 December 2026).\nThe SBI personal-loan scheme page listed an effective annual rate of 10.00%–15.00%, varying by applicable spread.\nThese are annual percentage rates or specified spreads, not APR, not a live quote and not FinBase policy. Actual pricing depends on current terms, eligibility and loan variant. Verify the official source before applying.",
+      "reference_title": "SBI — official Personal loan pricing",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/personal-loans-schemes"
+    },
+    {
+      "id": "rate-home-loan",
+      "title": "SBI example — Home loan",
+      "category": "Loan rate snapshots",
+      "aliases": [
+        "SBI home loan rate snapshot"
+      ],
+      "text": "Published SBI example (source date: 15 Oct 2026; checked 25 December 2026).\nSBI advertised home loan rates starting at 7.50% p.a. from 15 October 2026; terms apply. This is a starting rate, not a universal offer.\nThese are annual percentage rates or specified spreads, not APR, not a live quote and not FinBase policy. Actual pricing depends on current terms, eligibility and loan variant. Verify the official source before applying.",
+      "reference_title": "SBI — official Home loan pricing",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/home-loans-interest-rates-current"
+    },
+    {
+      "id": "rate-education-loan",
+      "title": "SBI example — Education loan",
+      "category": "Loan rate snapshots",
+      "aliases": [
+        "SBI education loan rate snapshot"
+      ],
+      "text": "Published SBI example (source date: 15 Oct 2026; checked 25 December 2026).\nSBI Student Loan: 10.15% without collateral for loans up to ₹7.50 lakh; 9.65% with collateral above ₹7.50 lakh. For selected institutions, Scholar Loan: 7.15%–7.90%. PM-Vidyalaxmi variants: 7.15%, 7.45% or 8.65%, depending on scheme. These rates are floating and scheme eligibility differs.\nThese are annual percentage rates or specified spreads, not APR, not a live quote and not FinBase policy. Actual pricing depends on current terms, eligibility and loan variant. Verify the official source before applying.",
+      "reference_title": "SBI — official Education loan pricing",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/education-loan-scheme"
+    },
+    {
+      "id": "rate-vehicle-loan",
+      "title": "SBI example — Vehicle loan",
+      "category": "Loan rate snapshots",
+      "aliases": [
+        "SBI vehicle loan rate snapshot"
+      ],
+      "text": "Published SBI example (source date: 15 Oct 2026; checked 25 December 2026).\nSBI new-car schemes: 8.55%–9.50%; green car: 8.45%–9.50%; eligible pre-owned car: 10.60%–15.75%; two-wheeler: 11.85%–15.85%. Rates differ by product, term and credit assessment.\nThese are annual percentage rates or specified spreads, not APR, not a live quote and not FinBase policy. Actual pricing depends on current terms, eligibility and loan variant. Verify the official source before applying.",
+      "reference_title": "SBI — official Vehicle loan pricing",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/auto-loans"
+    },
+    {
+      "id": "rate-gold-loan",
+      "title": "SBI example — Gold loan",
+      "category": "Loan rate snapshots",
+      "aliases": [
+        "SBI gold loan rate snapshot"
+      ],
+      "text": "Published SBI example (source date: 16 Jun 2026; checked 25 December 2026).\nSBI published 9.20% for 6-month bullet repayment, 9.30% for 12-month bullet repayment and 10.25% for EMI or overdraft variants. These different repayment structures are not interchangeable.\nThese are annual percentage rates or specified spreads, not APR, not a live quote and not FinBase policy. Actual pricing depends on current terms, eligibility and loan variant. Verify the official source before applying.",
+      "reference_title": "SBI — official Gold loan pricing",
+      "url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan/personal-gold-loans"
+    },
+    {
+      "id": "rate-fd-loan",
+      "title": "SBI example — Loan against fixed deposit",
+      "category": "Loan rate snapshots",
+      "aliases": [
+        "SBI loan against fixed deposit rate snapshot"
+      ],
+      "text": "Published SBI example (source date: 15 Oct 2026; checked 25 December 2026).\nSBI listed a spread of 1.00 percentage point over the applicable interest on the pledged domestic time deposit. The result depends on that deposit rate.\nThese are annual percentage rates or specified spreads, not APR, not a live quote and not FinBase policy. Actual pricing depends on current terms, eligibility and loan variant. Verify the official source before applying.",
+      "reference_title": "SBI — official Loan against fixed deposit pricing",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/loan-against-securities-and-consumer-durable-loans"
+    },
+    {
+      "id": "rate-fd",
+      "title": "SBI example — retail fixed deposit rates",
+      "category": "Deposit rate snapshots",
+      "aliases": [
+        "SBI fixed deposit rate snapshot",
+        "SBI FD rate snapshot"
+      ],
+      "text": "Published SBI retail domestic term-deposit schedule for deposits below ₹3 crore, effective 15 December 2026 (checked 25 December 2026). Annual rates, general public / senior citizen:\n• 7–45 days: 3.05% / 3.55%\n• 46–90 days: 5.00% / 5.50%\n• 91–179 days: 5.20% / 5.70%\n• 180–210 days: 5.65% / 6.15%\n• 211 days to less than 1 year: 5.90% / 6.40%\n• 1 to less than 2 years: 6.50% / 7.00%\n• 2 to less than 3 years: 6.65% / 7.15%\n• 3 to less than 5 years: 6.30% / 6.80%\n• 5 to 10 years: 6.05% / 7.05% (eligible senior deposit terms include the additional We-care premium).\nDated deposit-rate example, not a live quote or FinBase policy. Confirm current tenure, eligibility, compounding, payout and early-withdrawal conditions.",
+      "reference_title": "SBI — Retail domestic term deposit rates",
+      "url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits"
+    },
+    {
+      "id": "rate-savings",
+      "title": "SBI example — savings account interest",
+      "category": "Deposit rate snapshots",
+      "aliases": [
+        "SBI savings account rate snapshot"
+      ],
+      "text": "SBI’s published savings-bank deposit rate table, effective 15 June 2025 and checked 25 December 2026, stated 2.50% per annum across account balances. This is a dated published example, not a live quote or FinBase rate. Verify the current rate and account terms at the bank.",
+      "reference_title": "SBI — Savings bank deposit rates",
+      "url": "https://sbi.bank.in/web/interest-rates/savings-bank-deposits"
+    }
+  ],
+  "loan_products": [
+    {
+      "topic_id": "personal-loan",
+      "rate_id": "rate-personal-loan",
+      "name": "Personal loan",
+      "rate": "10.00%–15.00%",
+      "date": "28 Sep 2026 (page update)",
+      "details": "The SBI personal-loan scheme page listed an effective annual rate of 10.00%–15.00%, varying by applicable spread.",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/personal-loans-schemes",
+      "example_rate": 10
+    },
+    {
+      "topic_id": "home-loan",
+      "rate_id": "rate-home-loan",
+      "name": "Home loan",
+      "rate": "From 7.50%",
+      "date": "15 Oct 2026",
+      "details": "SBI advertised home loan rates starting at 7.50% p.a. from 15 October 2026; terms apply. This is a starting rate, not a universal offer.",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/home-loans-interest-rates-current",
+      "example_rate": 7.5
+    },
+    {
+      "topic_id": "education-loan",
+      "rate_id": "rate-education-loan",
+      "name": "Education loan",
+      "rate": "9.65%–10.15% (Student Loan)",
+      "date": "15 Oct 2026",
+      "details": "SBI Student Loan: 10.15% without collateral for loans up to ₹7.50 lakh; 9.65% with collateral above ₹7.50 lakh. For selected institutions, Scholar Loan: 7.15%–7.90%. PM-Vidyalaxmi variants: 7.15%, 7.45% or 8.65%, depending on scheme. These rates are floating and scheme eligibility differs.",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/education-loan-scheme",
+      "example_rate": 10.15
+    },
+    {
+      "topic_id": "vehicle-loan",
+      "rate_id": "rate-vehicle-loan",
+      "name": "Vehicle loan",
+      "rate": "8.55%–9.50% (new car)",
+      "date": "15 Oct 2026",
+      "details": "SBI new-car schemes: 8.55%–9.50%; green car: 8.45%–9.50%; eligible pre-owned car: 10.60%–15.75%; two-wheeler: 11.85%–15.85%. Rates differ by product, term and credit assessment.",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/auto-loans",
+      "example_rate": 8.55
+    },
+    {
+      "topic_id": "gold-loan",
+      "rate_id": "rate-gold-loan",
+      "name": "Gold loan",
+      "rate": "9.20%–10.25%",
+      "date": "16 Jun 2026",
+      "details": "SBI published 9.20% for 6-month bullet repayment, 9.30% for 12-month bullet repayment and 10.25% for EMI or overdraft variants. These different repayment structures are not interchangeable.",
+      "url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan/personal-gold-loans",
+      "example_rate": 10.25
+    },
+    {
+      "topic_id": "fd-loan",
+      "rate_id": "rate-fd-loan",
+      "name": "Loan against fixed deposit",
+      "rate": "Deposit rate + 1.00 percentage point",
+      "date": "15 Oct 2026",
+      "details": "SBI listed a spread of 1.00 percentage point over the applicable interest on the pledged domestic time deposit. The result depends on that deposit rate.",
+      "url": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/loan-against-securities-and-consumer-durable-loans",
+      "example_rate": null
+    },
+    {
+      "topic_id": "business-loan",
+      "rate_id": null,
+      "name": "Business / MSME loan",
+      "rate": "Request a scheme-specific quote",
+      "date": null,
+      "details": "No verified numeric rate is included for this product. Compare the current official lender terms, APR and fees.",
+      "url": "https://sbi.bank.in/web/interest-rates",
+      "example_rate": null
+    },
+    {
+      "topic_id": "property-loan",
+      "rate_id": null,
+      "name": "Loan against property",
+      "rate": "Request a scheme-specific quote",
+      "date": null,
+      "details": "No verified numeric rate is included for this product. Compare the current official lender terms, APR and fees.",
+      "url": "https://sbi.bank.in/web/interest-rates",
+      "example_rate": null
+    },
+    {
+      "topic_id": "agri-loan",
+      "rate_id": null,
+      "name": "Agricultural loan",
+      "rate": "Request a scheme-specific quote",
+      "date": null,
+      "details": "No verified numeric rate is included for this product. Compare the current official lender terms, APR and fees.",
+      "url": "https://sbi.bank.in/web/interest-rates",
+      "example_rate": null
+    }
+  ]
+}

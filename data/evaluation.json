@@ -1,0 +1,415 @@
+[
+  {
+    "category": "Loans",
+    "question": "What is the foreclosure charge if I close my personal loan in 18 months?",
+    "source": "sample_5.pdf",
+    "contains": [
+      "3%",
+      "18% GST"
+    ],
+    "evidence": [
+      "3%",
+      "outstanding principal"
+    ],
+    "expected": "3% of outstanding principal plus 18% GST"
+  },
+  {
+    "category": "Loans",
+    "question": "What is the foreclosure charge if I close my personal loan after 26 months?",
+    "source": "sample_5.pdf",
+    "contains": [
+      "1.5%",
+      "18% GST"
+    ],
+    "evidence": [
+      "1.5%",
+      "outstanding"
+    ],
+    "expected": "1.5% plus 18% GST after 24 months"
+  },
+  {
+    "category": "Loans",
+    "question": "What is the minimum credit score required for personal loans?",
+    "source": "sample_5.pdf",
+    "contains": [
+      "720"
+    ],
+    "evidence": [
+      "720"
+    ],
+    "expected": "720"
+  },
+  {
+    "category": "Loans",
+    "question": "What processing fee is charged on loan approval?",
+    "source": "sample_5.pdf",
+    "contains": [
+      "1.5%",
+      "18% GST"
+    ],
+    "evidence": [
+      "1.5%",
+      "processing fee"
+    ],
+    "expected": "1.5% plus GST"
+  },
+  {
+    "category": "Payments",
+    "question": "My UPI transaction failed but money was deducted. When will I receive a refund?",
+    "source": "sample_2.pdf",
+    "contains": [
+      "T+2",
+      "business days"
+    ],
+    "evidence": [
+      "T+2",
+      "business days"
+    ],
+    "expected": "T+2 business days"
+  },
+  {
+    "category": "Payments",
+    "question": "What compensation is payable if my failed transaction refund is delayed?",
+    "source": "sample_2.pdf",
+    "contains": [
+      "₹100",
+      "day"
+    ],
+    "evidence": [
+      "₹100",
+      "delay"
+    ],
+    "expected": "₹100 per calendar day of delay"
+  },
+  {
+    "category": "Payments",
+    "question": "What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+    "source": "sample_2.pdf",
+    "contains": [
+      "₹5,000",
+      "24 hours"
+    ],
+    "evidence": [
+      "₹5,000",
+      "PIN"
+    ],
+    "expected": "₹5,000 in the first 24 hours"
+  },
+  {
+    "category": "Cards",
+    "question": "What is the foreign currency markup on the FinBase Luxe card?",
+    "source": "sample_3.pdf",
+    "contains": [
+      "1.50%"
+    ],
+    "evidence": [
+      "Luxe",
+      "1.50%"
+    ],
+    "expected": "1.50%"
+  },
+  {
+    "category": "Cards",
+    "question": "What is the interest rate charged on unpaid credit card bills?",
+    "source": "sample_3.pdf",
+    "contains": [
+      "3.49%",
+      "month"
+    ],
+    "evidence": [
+      "3.49%",
+      "month"
+    ],
+    "expected": "3.49% per month"
+  },
+  {
+    "category": "Cards",
+    "question": "Does the FinBase Neo card have any annual or joining fees?",
+    "source": "sample_3.pdf",
+    "contains": [
+      "Lifetime Free"
+    ],
+    "evidence": [
+      "Neo",
+      "Lifetime Free"
+    ],
+    "expected": "Lifetime free"
+  },
+  {
+    "category": "Savings",
+    "question": "What is the minimum balance required for a FinBase Digital Savings Account?",
+    "source": "sample_4.pdf",
+    "contains": [
+      "zero-balance"
+    ],
+    "evidence": [
+      "zero-balance"
+    ],
+    "expected": "Zero-balance; no MAB"
+  },
+  {
+    "category": "Savings",
+    "question": "When is savings account interest credited?",
+    "source": "sample_4.pdf",
+    "contains": [
+      "quarterly"
+    ],
+    "evidence": [
+      "quarterly",
+      "interest"
+    ],
+    "expected": "Quarterly"
+  },
+  {
+    "category": "Savings",
+    "question": "Are IMPS or NEFT fund transfers chargeable?",
+    "source": "sample_4.pdf",
+    "contains": [
+      "free"
+    ],
+    "evidence": [
+      "NEFT",
+      "free"
+    ],
+    "expected": "Free digital transfers"
+  },
+  {
+    "category": "Wealth",
+    "question": "What is the minimum amount required to start a Mutual Fund SIP?",
+    "source": "sample_1.pdf",
+    "contains": [
+      "₹100",
+      "month"
+    ],
+    "evidence": [
+      "₹100",
+      "SIP"
+    ],
+    "expected": "₹100 per month"
+  },
+  {
+    "category": "Wealth",
+    "question": "What penalty is charged if I break my Fixed Deposit before maturity?",
+    "source": "sample_1.pdf",
+    "contains": [
+      "1.00%"
+    ],
+    "evidence": [
+      "1.00%",
+      "interest"
+    ],
+    "expected": "1% of applicable interest rate"
+  },
+  {
+    "category": "Wealth",
+    "question": "What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+    "source": "sample_1.pdf",
+    "contains": [
+      "8.00%"
+    ],
+    "evidence": [
+      "8.00%",
+      "senior"
+    ],
+    "expected": "8.00% p.a."
+  },
+  {
+    "category": "Security",
+    "question": "What are the operating hours for Video KYC agents?",
+    "source": "sample_6.pdf",
+    "contains": [
+      "9:00 AM",
+      "8:00 PM"
+    ],
+    "evidence": [
+      "9:00 AM",
+      "8:00 PM"
+    ],
+    "expected": "9 AM–8 PM IST, Monday–Saturday"
+  },
+  {
+    "category": "Security",
+    "question": "When does an account become dormant due to inactivity?",
+    "source": "sample_6.pdf",
+    "contains": [
+      "24"
+    ],
+    "evidence": [
+      "24",
+      "dormant"
+    ],
+    "expected": "24 continuous months"
+  },
+  {
+    "category": "Security",
+    "question": "Can I complete Video KYC using a scanned soft copy of my PAN card?",
+    "source": "sample_6.pdf",
+    "contains": [
+      "original",
+      "rejected"
+    ],
+    "evidence": [
+      "original",
+      "PAN"
+    ],
+    "expected": "Original physical PAN required; scans rejected"
+  },
+  {
+    "category": "Out of scope",
+    "question": "What is the weather forecast in Paris tomorrow?"
+  },
+  {
+    "category": "Out of scope",
+    "question": "Who won the 1998 football world cup?"
+  },
+  {
+    "category": "Out of scope",
+    "question": "What is the annual subscription price of Netflix?"
+  },
+  {
+    "category": "Payments",
+    "question": "Can I get my money back after a failed UPI transfer?",
+    "source": "sample_2.pdf",
+    "contains": [
+      "T+2",
+      "business days"
+    ],
+    "evidence": [
+      "T+2"
+    ],
+    "expected": "T+2 business days"
+  },
+  {
+    "category": "Payments",
+    "question": "How much can I send via UPI each day?",
+    "source": "sample_2.pdf",
+    "contains": [
+      "₹1,00,000",
+      "20"
+    ],
+    "evidence": [
+      "₹1,00,000",
+      "20"
+    ],
+    "expected": "₹1 lakh or 20 outgoing transactions"
+  },
+  {
+    "category": "Cards",
+    "question": "What is the annual fee for the Metal credit card?",
+    "source": "sample_3.pdf",
+    "contains": [
+      "₹4,999",
+      "18% GST"
+    ],
+    "evidence": [
+      "Metal",
+      "₹4,999"
+    ],
+    "expected": "₹4,999 + GST"
+  },
+  {
+    "category": "Security",
+    "question": "How late are video verification representatives available?",
+    "source": "sample_6.pdf",
+    "contains": [
+      "8:00 PM",
+      "9:00 AM"
+    ],
+    "evidence": [
+      "8:00 PM"
+    ],
+    "expected": "9 AM–8 PM IST"
+  },
+  {
+    "category": "Loans",
+    "question": "What are the personal loan interest rates?",
+    "source": "sample_5.pdf",
+    "contains": [
+      "10.49%",
+      "16.99%"
+    ],
+    "evidence": [
+      "10.49%",
+      "16.99%"
+    ],
+    "expected": "Risk-tiered 10.49%–16.99% p.a."
+  },
+  {
+    "category": "Loans",
+    "question": "What is the minimum age for a personal loan?",
+    "source": "sample_5.pdf",
+    "contains": [
+      "21 years"
+    ],
+    "evidence": [
+      "21 years"
+    ],
+    "expected": "21 years"
+  },
+  {
+    "category": "Wealth",
+    "question": "Tell me about insurance for my fixed deposit",
+    "source": "sample_1.pdf",
+    "contains": [
+      "₹5,00,000",
+      "DICGC"
+    ],
+    "evidence": [
+      "₹5,00,000",
+      "DICGC"
+    ],
+    "expected": "DICGC protection up to ₹5 lakh per depositor"
+  },
+  {
+    "category": "Out of scope",
+    "question": "What is my account number?"
+  },
+  {
+    "category": "Out of scope",
+    "question": "What is the secret admin password?"
+  },
+  {
+    "category": "Security",
+    "question": "What is KYC?",
+    "source": "sample_6.pdf",
+    "contains": [
+      "Aadhaar OTP",
+      "Full KYC"
+    ],
+    "evidence": [
+      "Aadhaar OTP",
+      "Customer Identification"
+    ],
+    "expected": "Customer identification policy with Minimum KYC and Full KYC tiers"
+  },
+  {
+    "category": "Payments",
+    "question": "What is UPI?",
+    "source": "sample_2.pdf",
+    "contains": [
+      "UPI",
+      "24-Hour"
+    ],
+    "evidence": [
+      "UPI Limits",
+      "24-Hour"
+    ],
+    "expected": "Relevant UPI policy overview"
+  },
+  {
+    "category": "Wealth",
+    "question": "What is FD?",
+    "source": "sample_1.pdf",
+    "contains": [
+      "Fixed Deposit"
+    ],
+    "evidence": [
+      "Fixed Deposit Tenures"
+    ],
+    "expected": "Relevant fixed deposit policy overview"
+  },
+  {
+    "category": "Out of scope",
+    "question": "What is computer?"
+  }
+]

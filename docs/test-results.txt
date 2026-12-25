@@ -1,0 +1,121 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+2026-12-25 16:36:22,644 INFO Index ready: {'documents': 6, 'pages': 152, 'chunks': 218, 'faq_chunks': 60, 'embedding': 'TF-IDF word + character vectors', 'retrieval': 'Hybrid cosine + BM25 + FAQ reranking', 'vector_store': 'In-memory sparse vector index; SQLite document persistence'}
+2026-12-25 16:36:22,749 INFO HTTP Request: POST http://testserver/api/auth/signup "HTTP/1.1 201 Created"
+test_account_workflow (test_app.FinBaseTests.test_account_workflow) ... 2026-12-25 16:36:22,761 INFO HTTP Request: GET http://testserver/api/chat "HTTP/1.1 401 Unauthorized"
+2026-12-25 16:36:22,765 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 401 Unauthorized"
+2026-12-25 16:36:22,769 INFO HTTP Request: GET http://testserver/ "HTTP/1.1 303 See Other"
+2026-12-25 16:36:22,783 INFO HTTP Request: GET http://testserver/signup "HTTP/1.1 200 OK"
+2026-12-25 16:36:22,895 INFO HTTP Request: POST http://testserver/api/auth/signup "HTTP/1.1 201 Created"
+2026-12-25 16:36:22,902 INFO HTTP Request: GET http://testserver/api/auth/me "HTTP/1.1 200 OK"
+2026-12-25 16:36:22,909 INFO HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-25 16:36:22,916 INFO HTTP Request: POST http://testserver/api/auth/logout "HTTP/1.1 200 OK"
+2026-12-25 16:36:22,923 INFO HTTP Request: GET http://testserver/api/auth/me "HTTP/1.1 401 Unauthorized"
+2026-12-25 16:36:23,014 INFO HTTP Request: POST http://testserver/api/auth/signin "HTTP/1.1 401 Unauthorized"
+2026-12-25 16:36:23,081 INFO HTTP Request: POST http://testserver/api/auth/signin "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,153 INFO HTTP Request: POST http://testserver/api/auth/signup "HTTP/1.1 409 Conflict"
+2026-12-25 16:36:23,158 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 403 Forbidden"
+2026-12-25 16:36:23,163 INFO HTTP Request: GET http://testserver/api/auth/me "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,166 INFO HTTP Request: GET http://testserver/api/auth/me "HTTP/1.1 200 OK"
+ok
+test_banking_chat_auto_modes_and_isolation (test_app.FinBaseTests.test_banking_chat_auto_modes_and_isolation) ... 2026-12-25 16:36:23,210 INFO query latency_ms=39 abstained=False citations=1 mode=Banking learning guide
+2026-12-25 16:36:23,211 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,245 INFO query latency_ms=31 abstained=False citations=1 mode=Banking learning guide
+2026-12-25 16:36:23,247 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,289 INFO query latency_ms=38 abstained=False citations=1 mode=Banking learning guide
+2026-12-25 16:36:23,291 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,322 INFO query latency_ms=26 abstained=False citations=1 mode=Banking learning guide
+2026-12-25 16:36:23,324 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,359 INFO query latency_ms=30 abstained=False citations=1 mode=Banking learning guide
+2026-12-25 16:36:23,360 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,395 INFO query latency_ms=30 abstained=False citations=1 mode=Banking learning guide
+2026-12-25 16:36:23,396 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,430 INFO query latency_ms=30 abstained=False citations=1 mode=Banking learning guide
+2026-12-25 16:36:23,431 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,463 INFO query latency_ms=26 abstained=False citations=1 mode=Banking learning guide
+2026-12-25 16:36:23,464 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,592 INFO query latency_ms=125 abstained=False citations=1 mode=Banking learning guide
+2026-12-25 16:36:23,593 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,609 INFO query latency_ms=11 abstained=True citations=0 mode=Local extractive
+2026-12-25 16:36:23,611 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,685 INFO query latency_ms=4 abstained=False citations=1 mode=Local extractive
+2026-12-25 16:36:23,687 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,764 INFO query latency_ms=73 abstained=False citations=2 mode=Banking learning guide
+2026-12-25 16:36:23,768 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,775 INFO query latency_ms=0 abstained=True citations=0 mode=Account safety
+2026-12-25 16:36:23,776 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,873 INFO query latency_ms=5 abstained=True citations=0 mode=Local extractive
+2026-12-25 16:36:23,874 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,966 INFO query latency_ms=9 abstained=True citations=0 mode=Local extractive
+2026-12-25 16:36:23,967 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:23,975 INFO query latency_ms=0 abstained=True citations=0 mode=Account safety
+2026-12-25 16:36:23,976 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:24,072 INFO query latency_ms=90 abstained=False citations=3 mode=Banking learning guide
+2026-12-25 16:36:24,073 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:24,080 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 400 Bad Request"
+ok
+test_document_list_shape (test_app.FinBaseTests.test_document_list_shape) ... 2026-12-25 16:36:24,090 INFO HTTP Request: GET http://testserver/api/documents "HTTP/1.1 200 OK"
+ok
+test_education_catalog_and_definitions (test_app.FinBaseTests.test_education_catalog_and_definitions) ... 2026-12-25 16:36:24,097 INFO HTTP Request: GET http://testserver/api/education "HTTP/1.1 200 OK"
+2026-12-25 16:36:26,510 INFO HTTP Request: GET http://testserver/api/education/net-banking "HTTP/1.1 200 OK"
+2026-12-25 16:36:26,513 INFO HTTP Request: GET http://testserver/api/education/nonexistent "HTTP/1.1 404 Not Found"
+ok
+test_education_document_filter (test_app.FinBaseTests.test_education_document_filter) ... ok
+test_evaluation (test_app.FinBaseTests.test_evaluation) ... 2026-12-25 16:36:26,736 INFO HTTP Request: POST http://testserver/api/evaluate "HTTP/1.1 200 OK"
+ok
+test_follow_up (test_app.FinBaseTests.test_follow_up) ... 2026-12-25 16:36:26,846 INFO query latency_ms=5 abstained=False citations=1 mode=Local extractive
+2026-12-25 16:36:26,847 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+ok
+test_foreclosure_citation (test_app.FinBaseTests.test_foreclosure_citation) ... 2026-12-25 16:36:26,956 INFO query latency_ms=5 abstained=False citations=1 mode=Local extractive
+2026-12-25 16:36:26,957 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:26,963 INFO HTTP Request: GET http://testserver/api/documents/aad9ebca565916cef8ca/file "HTTP/1.1 200 OK"
+ok
+test_groq_provider_request_and_diagnostics (test_app.FinBaseTests.test_groq_provider_request_and_diagnostics) ... ok
+test_health_and_index (test_app.FinBaseTests.test_health_and_index) ... 2026-12-25 16:36:26,977 INFO HTTP Request: GET http://testserver/api/health "HTTP/1.1 200 OK"
+ok
+test_input_validation (test_app.FinBaseTests.test_input_validation) ... 2026-12-25 16:36:26,980 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 422 Unprocessable Entity"
+2026-12-25 16:36:26,987 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 400 Bad Request"
+2026-12-25 16:36:26,991 WARNING Document rejected: ValueError
+2026-12-25 16:36:26,993 INFO HTTP Request: POST http://testserver/api/documents "HTTP/1.1 400 Bad Request"
+ok
+test_llm_connection_status (test_app.FinBaseTests.test_llm_connection_status) ... 2026-12-25 16:36:26,995 INFO HTTP Request: GET http://testserver/api/health "HTTP/1.1 200 OK"
+2026-12-25 16:36:26,999 INFO HTTP Request: POST http://testserver/api/llm/check "HTTP/1.1 200 OK"
+2026-12-25 16:36:27,002 INFO HTTP Request: POST http://testserver/api/evaluate "HTTP/1.1 400 Bad Request"
+2026-12-25 16:36:27,008 INFO HTTP Request: POST http://testserver/api/llm/check "HTTP/1.1 200 OK"
+ok
+test_llm_explicit_fallback_and_real_generation (test_app.FinBaseTests.test_llm_explicit_fallback_and_real_generation) ... 2026-12-25 16:36:27,134 INFO query latency_ms=9 abstained=False citations=1 mode=LLM · llama3.2:3b
+2026-12-25 16:36:27,136 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:27,238 WARNING LLM unavailable/invalid (JSONDecodeError); switching to local evidence extraction
+2026-12-25 16:36:27,238 INFO query latency_ms=6 abstained=False citations=1 mode=Local extractive fallback
+2026-12-25 16:36:27,240 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+ok
+test_llm_validation_mock (test_app.FinBaseTests.test_llm_validation_mock) ... ok
+test_loan_center_catalog_and_procedures (test_app.FinBaseTests.test_loan_center_catalog_and_procedures) ... 2026-12-25 16:36:27,256 INFO HTTP Request: GET http://testserver/api/loans "HTTP/1.1 200 OK"
+2026-12-25 16:36:27,260 INFO HTTP Request: GET http://testserver/api/loans "HTTP/1.1 401 Unauthorized"
+ok
+test_out_of_scope (test_app.FinBaseTests.test_out_of_scope) ... 2026-12-25 16:36:28,255 INFO query latency_ms=7 abstained=True citations=0 mode=Local extractive
+2026-12-25 16:36:28,257 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:28,260 INFO query latency_ms=0 abstained=True citations=0 mode=Account safety
+2026-12-25 16:36:28,261 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:28,364 INFO query latency_ms=6 abstained=True citations=0 mode=Local extractive
+2026-12-25 16:36:28,368 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+ok
+test_rate_limits (test_app.FinBaseTests.test_rate_limits) ... ok
+test_short_topic_questions (test_app.FinBaseTests.test_short_topic_questions) ... ok
+test_unrelated_question_does_not_reuse_context (test_app.FinBaseTests.test_unrelated_question_does_not_reuse_context) ... 2026-12-25 16:36:28,552 INFO query latency_ms=31 abstained=True citations=0 mode=Local extractive
+2026-12-25 16:36:28,554 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:28,643 INFO query latency_ms=7 abstained=False citations=1 mode=Local extractive
+2026-12-25 16:36:28,645 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+ok
+test_upload_filter_delete (test_app.FinBaseTests.test_upload_filter_delete) ... 2026-12-25 16:36:28,987 INFO HTTP Request: POST http://testserver/api/documents "HTTP/1.1 200 OK"
+2026-12-25 16:36:28,996 INFO query latency_ms=5 abstained=False citations=1 mode=Local extractive
+2026-12-25 16:36:28,997 INFO HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-25 16:36:29,002 INFO HTTP Request: POST http://testserver/api/documents "HTTP/1.1 200 OK"
+2026-12-25 16:36:29,426 INFO HTTP Request: DELETE http://testserver/api/documents/b3d70e8af317aa525aa4 "HTTP/1.1 200 OK"
+2026-12-25 16:36:29,432 INFO HTTP Request: GET http://testserver/api/documents/b3d70e8af317aa525aa4/file "HTTP/1.1 404 Not Found"
+ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 10.216s
+
+OK

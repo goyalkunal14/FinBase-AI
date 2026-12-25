@@ -1,0 +1,607 @@
+{
+  "test": "Canonical learning-topic routing (offline, not semantic quality evaluation)",
+  "passed": 100,
+  "total": 100,
+  "cases": [
+    {
+      "question": "What is bank?",
+      "topic": "bank",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is net banking?",
+      "topic": "net-banking",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is mobile banking?",
+      "topic": "mobile-banking",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is activate net banking?",
+      "topic": "net-registration",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is transfer money using net banking?",
+      "topic": "net-transfer",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is open bank account?",
+      "topic": "account-opening",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is savings account?",
+      "topic": "savings-account",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is current account?",
+      "topic": "current-account",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is salary account?",
+      "topic": "salary-account",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is joint account?",
+      "topic": "joint-account",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is bank balance?",
+      "topic": "balance",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is nomination?",
+      "topic": "nomination",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is fixed deposit?",
+      "topic": "fd",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is recurring deposit?",
+      "topic": "rd",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is interest?",
+      "topic": "interest",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is maturity?",
+      "topic": "maturity",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is deposit insurance?",
+      "topic": "deposit-insurance",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is kyc?",
+      "topic": "kyc",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is video kyc?",
+      "topic": "video-kyc",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is upi?",
+      "topic": "upi",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is upi pin?",
+      "topic": "upi-pin",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is neft?",
+      "topic": "neft",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is rtgs?",
+      "topic": "rtgs",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is imps?",
+      "topic": "imps",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is ifsc?",
+      "topic": "ifsc",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is beneficiary?",
+      "topic": "beneficiary",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is qr code?",
+      "topic": "qr",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is digital wallet?",
+      "topic": "wallet",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is bill payment?",
+      "topic": "bill-pay",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is atm?",
+      "topic": "atm",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is debit card?",
+      "topic": "debit-card",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is credit card?",
+      "topic": "credit-card",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is credit card bill?",
+      "topic": "card-bill",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is credit limit?",
+      "topic": "credit-limit",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is cvv?",
+      "topic": "card-security",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is loan?",
+      "topic": "loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is personal loan?",
+      "topic": "personal-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is home loan?",
+      "topic": "home-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is education loan?",
+      "topic": "education-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is vehicle loan?",
+      "topic": "vehicle-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is business loan?",
+      "topic": "business-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is emi?",
+      "topic": "emi",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is apr?",
+      "topic": "apr",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is secured loan?",
+      "topic": "secured-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is loan prepayment?",
+      "topic": "foreclosure",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is credit score?",
+      "topic": "credit-score",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is overdraft?",
+      "topic": "overdraft",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is cheque?",
+      "topic": "cheque",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is otp?",
+      "topic": "otp",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is phishing?",
+      "topic": "phishing",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is report fraud?",
+      "topic": "fraud-report",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is bank complaint?",
+      "topic": "complaints",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is failed payment?",
+      "topic": "failed-payment",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is dormant account?",
+      "topic": "dormant",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is mutual fund?",
+      "topic": "mutual-fund",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is sip?",
+      "topic": "sip",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is nav?",
+      "topic": "nav",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is risk?",
+      "topic": "risk",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is bond?",
+      "topic": "bonds",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is saving?",
+      "topic": "saving",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is inflation?",
+      "topic": "inflation",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is rbi?",
+      "topic": "rbi",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is repo rate?",
+      "topic": "repo-rate",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is reverse repo?",
+      "topic": "reverse-repo",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is crr?",
+      "topic": "crr",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is slr?",
+      "topic": "slr",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is bank rate?",
+      "topic": "bank-rate",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is nbfc?",
+      "topic": "nbfc",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is bsbda?",
+      "topic": "bsbda",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is nre?",
+      "topic": "nre",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is nro?",
+      "topic": "nro",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is fcnr?",
+      "topic": "fcnr",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is cts?",
+      "topic": "cts",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is micr?",
+      "topic": "micr",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is utr?",
+      "topic": "utr",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is pan?",
+      "topic": "pan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is debit?",
+      "topic": "debit-credit",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is loan tenure?",
+      "topic": "loan-tenure",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is credit card vs debit card?",
+      "topic": "card-comparison",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is swift?",
+      "topic": "swift",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is bic?",
+      "topic": "bic",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is nach?",
+      "topic": "nach",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is rupay?",
+      "topic": "rupay",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is gold loan?",
+      "topic": "gold-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is loan against fixed deposit?",
+      "topic": "fd-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is loan against property?",
+      "topic": "property-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is agriculture loan?",
+      "topic": "agri-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is loan rejection?",
+      "topic": "loan-rejection",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is loan interest rates?",
+      "topic": "loan-rate-basics",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is apply debit card?",
+      "topic": "debit-card-apply",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is close bank account?",
+      "topic": "account-closure",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is transfer money?",
+      "topic": "bank-transfer",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is SBI personal loan rate snapshot?",
+      "topic": "rate-personal-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is SBI home loan rate snapshot?",
+      "topic": "rate-home-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is SBI education loan rate snapshot?",
+      "topic": "rate-education-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is SBI vehicle loan rate snapshot?",
+      "topic": "rate-vehicle-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is SBI gold loan rate snapshot?",
+      "topic": "rate-gold-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is SBI loan against fixed deposit rate snapshot?",
+      "topic": "rate-fd-loan",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is SBI fixed deposit rate snapshot?",
+      "topic": "rate-fd",
+      "pass": true,
+      "answer_type": "education"
+    },
+    {
+      "question": "What is SBI savings account rate snapshot?",
+      "topic": "rate-savings",
+      "pass": true,
+      "answer_type": "education"
+    }
+  ]
+}
